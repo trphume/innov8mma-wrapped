@@ -1,0 +1,92 @@
+id,name,checkin_datetime,class,class_datetime,penalty_checkin,source
+sim_cb927fc9d15ff1a25c5c91bf,Praewa Sitthikul,2026-01-06 6:28 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_68c91f29d89425d789a5d776,Praewa Sitthikul,2026-01-14 6:18 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_5e2ed6c5fc72487f1ffe995d,Praewa Sitthikul,2026-01-15 6:25 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_34e80a866ae3f8c3f845e13a,Praewa Sitthikul,2026-01-20 6:12 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_88c18b9ace7e15bc974223f6,Praewa Sitthikul,2026-01-21 6:19 PM,Muay Thai,2026-12-25 2:00 AM,,member_app_iOS
+sim_aad6664c0ba1ba7a6e0bc1df,Praewa Sitthikul,2026-01-27 6:24 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_b0f4e07ca7ab6022d46ebc6e,Praewa Sitthikul,2026-01-28 6:31 PM,Brazilian Jiu-Jitsu - No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_4b7049e099a2d676dc053e13,Praewa Sitthikul,2026-01-30 6:28 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_e3d649129c52d6ce7330f995,Praewa Sitthikul,2026-02-03 5:05 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_0d6eb84c9068b96878285887,Praewa Sitthikul,2026-02-04 6:32 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d26c54dbd4e5c405438196a7,Praewa Sitthikul,2026-02-05 6:20 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_bf78ec96c987bd56c8bef5df,Praewa Sitthikul,2026-02-19 4:55 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_f25082e2d8979cabba80d69b,Praewa Sitthikul,2026-03-02 6:24 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_cb0e5a5c7f4c8150e36d1917,Praewa Sitthikul,2026-03-03 4:58 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,member_app_iOS
+sim_1fb6c89270916267bb15df65,Praewa Sitthikul,2026-03-06 6:29 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_e6d67f5d8f8dbba07116e11d,Praewa Sitthikul,2026-03-09 4:47 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_ca5c33c7a237ec05e19c741c,Praewa Sitthikul,2026-03-10 6:20 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_1077a354d172081522faeda8,Praewa Sitthikul,2026-03-11 4:44 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,member_app_iOS
+sim_29513b164d855b164180900f,Praewa Sitthikul,2026-03-12 4:58 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_d8db4c84f17be7eb5c5d1e0d,Praewa Sitthikul,2026-03-16 6:25 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_bec5bd4afaad07ae82f90016,Praewa Sitthikul,2026-03-17 4:58 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_8b60d4f2dec1e32758baa2cc,Praewa Sitthikul,2026-03-18 4:53 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_97621073152a2ffcd6e0d34b,Praewa Sitthikul,2026-03-18 6:25 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_f82f83015e77f81f4222737e,Praewa Sitthikul,2026-03-19 6:23 PM,Brazilian Jiu-Jitsu - No Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_7fafc5fbe851ed708ca2a6ca,Praewa Sitthikul,2026-03-23 4:57 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_164458ce990b73d57f787d0f,Praewa Sitthikul,2026-03-24 4:59 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_f54f654d3536b7decec45410,Praewa Sitthikul,2026-03-26 6:20 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_e642df4766b7118a2ed00540,Praewa Sitthikul,2026-04-22 4:42 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_cf95fb3e45ccea627a2722f7,Praewa Sitthikul,2026-05-05 6:31 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_4e688fdc70481d5cdb3b9b14,Praewa Sitthikul,2026-05-06 5:03 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_e87d7c6b4cd8ce2973963e27,Praewa Sitthikul,2026-05-08 5:00 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_9660fa7addcbb4bb99324b05,Praewa Sitthikul,2026-05-12 5:02 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_58d37ef03bb57f3d538338c5,Praewa Sitthikul,2026-05-13 4:40 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_d45dc636304d345a493bad32,Praewa Sitthikul,2026-05-13 6:22 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_94f8219413bc79f02d344b97,Praewa Sitthikul,2026-05-14 4:56 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_6c4934681ed67800c9579523,Praewa Sitthikul,2026-05-18 6:24 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c52c736e50c7f4f3264e4227,Praewa Sitthikul,2026-05-19 5:05 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_515b28982069ce943996aabb,Praewa Sitthikul,2026-05-21 4:47 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_0227543b26e615fee5d0826d,Praewa Sitthikul,2026-05-22 6:27 PM,Brazilian Jiu-Jitsu - GI,2026-12-25 2:00 AM,,staff_app_ios
+sim_8b74de0b9881fd3fbb81411e,Praewa Sitthikul,2026-05-26 4:52 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_bd030603602b27ff05850fb6,Praewa Sitthikul,2026-05-27 4:55 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_e3b76ef71ccc1aa905af5fa2,Praewa Sitthikul,2026-05-27 6:18 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d7b211fe21b2591fb44216b1,Praewa Sitthikul,2026-05-29 6:22 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_e77c9f0a85b730df94648fbf,Praewa Sitthikul,2026-06-01 4:54 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_4f5401074b80fb7dbf078c6c,Praewa Sitthikul,2026-06-01 6:12 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c0d73954753f8e3ae25fea00,Praewa Sitthikul,2026-06-02 5:05 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_6c5e1a06b5db541f38827220,Praewa Sitthikul,2026-06-04 4:46 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_9ad65a15220d9954054c6be7,Praewa Sitthikul,2026-06-23 4:58 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_91ce88c17aacecc819d8f9b8,Praewa Sitthikul,2026-07-06 6:16 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_cfa635008e2514603c82eb84,Praewa Sitthikul,2026-07-13 6:17 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_9d7fac4e99756552173fd2ca,Praewa Sitthikul,2026-07-16 4:42 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_d644a87265c5dffe6813aaba,Praewa Sitthikul,2026-07-20 4:41 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_fa7521ddd458f10d93096c24,Praewa Sitthikul,2026-07-21 6:22 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_fcd0bb29623dcc68f68dba1c,Praewa Sitthikul,2026-07-22 6:11 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_7c408cfc0b6e4cb027c8f925,Praewa Sitthikul,2026-07-23 6:33 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_6e289d2ce460a14f34c044a8,Praewa Sitthikul,2026-07-27 6:26 PM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_7c5aad4f708827a64093d33c,Praewa Sitthikul,2026-07-30 5:05 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_fc060b1d97e06ad61660aa1d,Praewa Sitthikul,2026-08-03 6:17 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_defe033184db034538851e2c,Praewa Sitthikul,2026-08-04 6:10 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_dbd7422d0d5e8949bc0fa2c3,Praewa Sitthikul,2026-08-06 5:02 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_c1e3bb4550439c743630d935,Praewa Sitthikul,2026-08-25 4:50 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_d5d75089d29ea61d975d10d4,Praewa Sitthikul,2026-08-27 4:50 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_e02f614d0d0b8e402424a763,Praewa Sitthikul,2026-09-14 6:16 PM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_8529856d95b3ea48719e4bb6,Praewa Sitthikul,2026-09-15 6:26 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_0222d30bcaa9b4ee06a1b255,Praewa Sitthikul,2026-09-16 6:25 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_11fb693803cdc14ec9d5dab4,Praewa Sitthikul,2026-09-18 6:16 PM,Brazilian Jiu-Jitsu - NoGI - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_99366cc9bf40c0dcab0f00e9,Praewa Sitthikul,2026-09-21 4:44 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_97feb4418cc7e9a3c75da8dd,Praewa Sitthikul,2026-09-22 4:50 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_805403b58700ecee45c3b195,Praewa Sitthikul,2026-09-23 4:43 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_7ac2f2bd2d3c4ae49dbc594b,Praewa Sitthikul,2026-09-24 4:55 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_91eed4c26fb777d7043a9f22,Praewa Sitthikul,2026-09-28 6:12 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_4777b4e329fcade8695b5455,Praewa Sitthikul,2026-09-29 6:27 PM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_000f7bd13d77524f5df4bb4c,Praewa Sitthikul,2026-09-30 6:16 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_c34eb306894716ba5aa54f5e,Praewa Sitthikul,2026-10-02 4:47 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_cd60f4f4d3e0876e1d51bb0a,Praewa Sitthikul,2026-10-07 4:49 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_0baf43f24ab4dab8a295852e,Praewa Sitthikul,2026-10-13 4:41 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_196719b2c9ad5fd5545e0f9e,Praewa Sitthikul,2026-10-14 6:21 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d5a97772a2639e20a4cb9d6f,Praewa Sitthikul,2026-11-03 5:03 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,member_app_iOS
+sim_0ffd43269b73c37500da53b2,Praewa Sitthikul,2026-11-17 5:01 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_e9128151cc54da3b419b30f9,Praewa Sitthikul,2026-11-19 4:45 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_d0aa5d170b3d1011e5580e63,Praewa Sitthikul,2026-11-19 6:13 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_aaf5f3812a15dc539bf8375b,Praewa Sitthikul,2026-11-23 4:44 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_82869098e96173e7c60674d4,Praewa Sitthikul,2026-11-23 6:12 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_da1ed9ec8b6ffc777be60efe,Praewa Sitthikul,2026-11-24 4:56 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_ba6a67e9bcd7a419293a4c06,Praewa Sitthikul,2026-11-25 6:26 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_edde36553208c2a7c8a7daeb,Praewa Sitthikul,2026-12-01 5:04 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_590c4be38936f69f1c4920ca,Praewa Sitthikul,2026-12-02 7:03 PM,Brazilian Jiu-Jitsu - No Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_b8c5ca04326885e9ce56f1a6,Praewa Sitthikul,2026-12-03 6:25 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1848d86fc95a77c725f2522d,Praewa Sitthikul,2026-12-09 5:03 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_ba328344ba89039f45817a78,Praewa Sitthikul,2026-12-17 4:53 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_b55cc80c555a0e4737025321,Praewa Sitthikul,2026-12-22 4:59 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios

@@ -1,0 +1,259 @@
+id,name,checkin_datetime,class,class_datetime,penalty_checkin,source
+sim_6fd0e448932065a60a8199bf,Rin Talvarin,2026-01-02 6:12 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_c8eee450acfb1833ebef5a93,Rin Talvarin,2026-01-03 8:13 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_9096be0e8f702eb11522a503,Rin Talvarin,2026-01-05 8:34 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_136a35cc0ca0175a1e394ea6,Rin Talvarin,2026-01-06 8:32 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_ebe95271f221804579d2fe2b,Rin Talvarin,2026-01-06 6:28 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_d56d51e98a032d9000480e7c,Rin Talvarin,2026-01-07 8:25 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_9364df35a7084f2249cc4f2f,Rin Talvarin,2026-01-07 6:14 PM,Brazilian Jiu-Jitsu - No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_2a37d410befe8a067e695402,Rin Talvarin,2026-01-08 6:21 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_4230f6a9263b448439f84770,Rin Talvarin,2026-01-10 4:23 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_40c817681bb073516d58cc0d,Rin Talvarin,2026-01-15 8:12 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_091c6ddb2c410e7a86a598cd,Rin Talvarin,2026-01-15 6:12 PM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_a14e559cb33187cf51ca22ed,Rin Talvarin,2026-01-18 9:29 AM,Brazilian Jiu-Jitsu - Open Mat ,2026-12-25 2:00 AM,,staff_app_ios
+sim_16bebdfb03f0fd2672613fa4,Rin Talvarin,2026-01-19 6:12 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_de6e5fe5a7f6da59fff61706,Rin Talvarin,2026-01-22 6:30 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_c86b55654e8b0bd62dc4488c,Rin Talvarin,2026-01-23 8:32 AM,Brazilian Jiu-Jitsu - Gi,2026-12-25 2:00 AM,,member_app_iOS
+sim_57881e88b9f16c0aa106ab44,Rin Talvarin,2026-01-23 6:10 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_7faee028d2028b1c1bcb2308,Rin Talvarin,2026-01-24 8:32 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_6c5c52eba2c837a4c1a7b9aa,Rin Talvarin,2026-01-24 4:33 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_71d91f43dc77c497bbc81b3d,Rin Talvarin,2026-01-26 6:15 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_6e26bfccdae8946f39f29afa,Rin Talvarin,2026-01-27 8:12 AM,Brazilian Jiu-Jitsu - No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_04fef432c354fd552bb30242,Rin Talvarin,2026-01-27 6:26 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_55f08ed1136b3fa9a52ea6a9,Rin Talvarin,2026-01-28 8:28 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_21e58fbf6e678be28c2fe9f9,Rin Talvarin,2026-01-28 6:13 PM,Muay Thai,2026-12-25 2:00 AM,,member_app_iOS
+sim_949e1533877820b1ef32c056,Rin Talvarin,2026-01-29 8:22 AM,Brazilian Jiu-Jitsu - No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_37e78e108c0c74d7b14ec9ff,Rin Talvarin,2026-01-29 6:10 PM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_23c35be750049958f99224a6,Rin Talvarin,2026-01-30 8:24 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_73f4448ddf355f8b1a993cc0,Rin Talvarin,2026-01-30 6:27 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_89424b36ee0a2d2809451b92,Rin Talvarin,2026-01-31 4:11 PM,Muay Thai,2026-12-25 2:00 AM,,member_app_iOS
+sim_43f3f05855fb9fd2572797dc,Rin Talvarin,2026-02-02 8:29 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_b923fdbdcb7966b317ee5354,Rin Talvarin,2026-02-02 6:33 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_95e6228ea6ee105d4f427419,Rin Talvarin,2026-02-03 8:14 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_ca2a993057d0ba929d1786b7,Rin Talvarin,2026-02-03 6:28 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_a9806edd55e46f5d266c6640,Rin Talvarin,2026-02-04 8:21 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_8414080d45ac0440eb544b64,Rin Talvarin,2026-02-05 8:27 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1c2ca5b6c541749f77395fe5,Rin Talvarin,2026-02-05 6:34 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_5cfa25186613dd6d8db14dd5,Rin Talvarin,2026-02-07 9:43 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_b27139f5ce7b5df0cf0474ec,Rin Talvarin,2026-02-07 4:10 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_9ccd29603aa38c5389878661,Rin Talvarin,2026-02-09 8:20 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c79898993d16c7aafa0d15ba,Rin Talvarin,2026-02-09 6:24 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_06986b0289e36c414b77bb44,Rin Talvarin,2026-02-10 8:11 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_bc8e7c01c10bc8c66fcb5c0e,Rin Talvarin,2026-02-10 6:10 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_b13de6dfe4f8bbdfe40220fe,Rin Talvarin,2026-02-11 6:32 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_311603cd2b298ebd4eaff644,Rin Talvarin,2026-02-12 8:21 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_97ab8458d434a3a743ba272a,Rin Talvarin,2026-02-13 8:22 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_2f2030960bc589aefe61aefb,Rin Talvarin,2026-02-14 4:27 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_979199faa838469516f52b90,Rin Talvarin,2026-02-19 7:15 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d9d1f2bafecc5bcccfff7e59,Rin Talvarin,2026-02-19 8:18 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2c8cedec27cd85d75f29524a,Rin Talvarin,2026-02-20 8:24 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_eaa73db6014c870e18fa41b4,Rin Talvarin,2026-02-21 9:54 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_fc1c87dc8771ef5cec2a63dd,Rin Talvarin,2026-02-21 4:14 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_905d67d62f6291bdebe8badc,Rin Talvarin,2026-02-23 6:22 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d0b4574cdea4c73d3d725951,Rin Talvarin,2026-02-24 8:15 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_165682879b73ef1346dfac44,Rin Talvarin,2026-02-24 6:17 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_3acf714720b374cf3a550a5f,Rin Talvarin,2026-02-25 8:31 AM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_f0b71ed83938def95d519275,Rin Talvarin,2026-02-26 8:24 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1b0fd3f8398d7375f7661439,Rin Talvarin,2026-02-27 8:12 AM,Brazilian Jiu-Jitsu - No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_b71412d775deefe418456df4,Rin Talvarin,2026-02-27 6:26 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_ac059b82fcf2bcfc76e1ad57,Rin Talvarin,2026-02-28 9:53 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_27658e27776164b633f65c3e,Rin Talvarin,2026-02-28 4:27 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_cea22939ec1cd05f7370a443,Rin Talvarin,2026-03-03 6:12 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_653b2ecec211fde545a2e376,Rin Talvarin,2026-03-04 8:34 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_1d78c03bcbea7ea0ca56d285,Rin Talvarin,2026-03-04 6:27 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_349b768ba12306bf15e349c2,Rin Talvarin,2026-03-05 8:10 AM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_ce29d9cd9d2f220e836ddd8a,Rin Talvarin,2026-03-05 6:26 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_66dd5ba52197177533840cf2,Rin Talvarin,2026-03-09 8:21 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_3c2bb23b8e59d14d2645083c,Rin Talvarin,2026-03-10 6:27 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_24cf5f760b18b1fd09f4d43f,Rin Talvarin,2026-03-11 8:16 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_646c94057710b38b0ab1c248,Rin Talvarin,2026-03-12 8:23 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c6c067271ab2ac98950f848d,Rin Talvarin,2026-03-12 6:17 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_7b692786c8f23c8571e0fcf4,Rin Talvarin,2026-03-19 8:23 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_4aa84af5ef3bac5ae56f8275,Rin Talvarin,2026-03-20 8:19 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_0173ef867cd18fe8dfc93d84,Rin Talvarin,2026-03-23 8:24 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_ad12f49cc4b8a3f643fad4bb,Rin Talvarin,2026-03-25 6:26 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_2daa6e96eaeb428516b2df98,Rin Talvarin,2026-03-26 6:16 PM,Brazilian Jiu-Jitsu - No Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_0155686905056be6955a6741,Rin Talvarin,2026-03-30 8:28 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_1cf7971d8e6ad434a16a3b60,Rin Talvarin,2026-04-02 8:29 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_bbb338a64c88adf7fb98fc2e,Rin Talvarin,2026-04-02 6:31 PM,Brazilian Jiu-Jitsu - No Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_447eb63c3fd7476fbaac5dba,Rin Talvarin,2026-04-04 10:01 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_30a46d1cfa987803c7822822,Rin Talvarin,2026-04-07 8:18 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a49a02aaa0d9391f9cb129b6,Rin Talvarin,2026-04-08 8:11 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_785e708bf2e68e848db9e1f3,Rin Talvarin,2026-04-08 6:19 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_3b2f536f1e566b976079146d,Rin Talvarin,2026-04-21 6:17 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_1f01225e608d399d42df2dc6,Rin Talvarin,2026-04-23 8:19 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_36dcc67e4da4d5491c921d1a,Rin Talvarin,2026-04-25 4:13 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2241223523a183fe6e5a2ddc,Rin Talvarin,2026-04-27 8:31 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_7e84088d64edb58bf1d2fd53,Rin Talvarin,2026-04-28 8:24 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_fd368cfb5402154423d7f8af,Rin Talvarin,2026-04-28 6:16 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_e5f57c5f0c6584af2c0d6c25,Rin Talvarin,2026-04-29 8:17 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_62432517d3828816cfb336b0,Rin Talvarin,2026-04-30 8:19 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_809f5c5b4694bc7e5ebcd885,Rin Talvarin,2026-05-04 8:33 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_0fa8cc223aad6bb1cdb0f611,Rin Talvarin,2026-05-05 6:25 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_a0e42acf3c3476c49e60923c,Rin Talvarin,2026-05-06 8:22 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_8697e420146bc5674f3526b5,Rin Talvarin,2026-05-06 6:10 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_40376e1f3026379f6f78579f,Rin Talvarin,2026-05-07 8:22 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_4de3d7096bdf7844df732bc5,Rin Talvarin,2026-05-07 6:21 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_76dd09ec20ca7dd44491a0b0,Rin Talvarin,2026-05-09 9:51 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_893e3c919bb7f63c43e5a8fc,Rin Talvarin,2026-05-09 4:12 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_98767e28ca754297a4bbf12e,Rin Talvarin,2026-05-11 8:30 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_49b31e5ef17190f53ea18d65,Rin Talvarin,2026-05-11 6:26 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1db1cbc029b1f7af5038c001,Rin Talvarin,2026-05-12 6:10 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_35669872d2d354487fd61219,Rin Talvarin,2026-05-13 8:32 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_87bf01a4a071078fff62fd65,Rin Talvarin,2026-05-14 8:13 AM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_9e954c688dbc85b558f41f0e,Rin Talvarin,2026-05-14 6:15 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_09cda4d8205b0d2060e287c4,Rin Talvarin,2026-05-16 10:00 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_97c8d37b4f1afe6836f8d44f,Rin Talvarin,2026-05-16 12:45 PM,Open Mat - Striking Session,2026-12-25 2:00 AM,,staff_app_ios
+sim_1f19eea04e57cbfcb23e787b,Rin Talvarin,2026-05-18 8:34 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_6ce89e1e72fd42fc60efc8d8,Rin Talvarin,2026-05-18 6:35 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_41c449343a6d3076ae500e81,Rin Talvarin,2026-05-19 8:13 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_37141c69f92e046d217cf7af,Rin Talvarin,2026-05-19 6:30 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_07c4f12b5fde25b4300c6fcd,Rin Talvarin,2026-05-21 6:27 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2384d257f5db3c0921e28fde,Rin Talvarin,2026-05-22 8:33 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_dd48907f228be74d4b1f50bd,Rin Talvarin,2026-05-25 8:28 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_97d67614f93bf00439689a9a,Rin Talvarin,2026-05-26 6:26 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_72639754ed710f7bfaca061b,Rin Talvarin,2026-06-30 4:51 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_63a4bf1fdf9ce8ac1d8cc387,Rin Talvarin,2026-07-01 4:53 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_4f716ff297c40f70302b1ff5,Rin Talvarin,2026-07-02 4:59 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_e2a6b43d5070711cd088ddc0,Rin Talvarin,2026-07-03 4:48 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_ae1370c3b687d105d1eb32b8,Rin Talvarin,2026-07-04 9:47 AM,Brazilian Jiu-Jitsu - Gi & NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_67387af16208f37b311bf901,Rin Talvarin,2026-07-09 4:47 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_00185b5ddf3ce64d12b1c8d9,Rin Talvarin,2026-07-11 9:57 AM,Brazilian Jiu-Jitsu - Gi & NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_5688c59f189030546d43495d,Rin Talvarin,2026-07-13 8:17 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_b8bcd863bd3a717d3219fde0,Rin Talvarin,2026-07-17 4:52 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,member_app_iOS
+sim_a2ff5614fd2434ed269c8f92,Rin Talvarin,2026-07-20 6:24 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d6a579adc098f705beb89b60,Rin Talvarin,2026-07-21 8:11 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_565d6d7c2dca43cef2c3dc38,Rin Talvarin,2026-07-22 8:22 AM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_f7ce682be2fe5f9bacb51fd4,Rin Talvarin,2026-07-23 8:17 AM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_39620056e2624f66c1c749a9,Rin Talvarin,2026-07-24 4:41 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_a6da2c9776a407e04ff78054,Rin Talvarin,2026-07-27 8:28 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_040682fce4fcb2f22b6d9739,Rin Talvarin,2026-07-28 6:19 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_24eb79fd6e604ed865592dd5,Rin Talvarin,2026-07-31 8:12 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2028f50b3ccc4cbbd05b7b99,Rin Talvarin,2026-07-31 6:23 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_190f2bbd2dc3189d8443b291,Rin Talvarin,2026-08-01 10:01 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_81bcc8ef0afd0d358b60d018,Rin Talvarin,2026-08-01 4:28 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_9c5743e90d811a5e1830c7bc,Rin Talvarin,2026-08-03 6:17 PM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_aa1c649d4493449db3d3b1ee,Rin Talvarin,2026-08-04 7:09 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2bc22d36c2ef05c8c2740c96,Rin Talvarin,2026-08-04 6:28 PM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_8f44c7e12ea134197a6c5ba3,Rin Talvarin,2026-08-05 8:17 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_057177f5b19501b96513bd65,Rin Talvarin,2026-08-05 4:00 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_76b63ce7dfb94fb7c325a4d1,Rin Talvarin,2026-08-06 8:28 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_9ee7a173962010d9a65a3fa4,Rin Talvarin,2026-08-06 6:34 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_84950f205e4d16070391c86a,Rin Talvarin,2026-08-07 8:15 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c9b67a4abd10b1db3b7b841f,Rin Talvarin,2026-08-07 3:53 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_310161887790b15cc13ef99d,Rin Talvarin,2026-08-08 12:03 PM,Open Mat - Grappling & Striking - Gi & No-Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_d918e291278dacf23c060ea1,Rin Talvarin,2026-08-10 3:49 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_7a6b2e3c531204651a977ca7,Rin Talvarin,2026-08-11 6:15 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_fb8248929163eb28dc51b4a5,Rin Talvarin,2026-08-12 8:10 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_00fe38c949fc474b54668dbc,Rin Talvarin,2026-08-12 3:50 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_7b7acca611274262da774d0a,Rin Talvarin,2026-08-13 8:10 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_667c853a1d68637555a8b0bb,Rin Talvarin,2026-08-15 9:48 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_33be0e200bd4000ab95dc951,Rin Talvarin,2026-08-15 4:12 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_acbef84a8488efe6b413f210,Rin Talvarin,2026-08-17 8:21 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_4da99dcef50e5d3ed81f07d2,Rin Talvarin,2026-08-17 4:01 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_325f6fd2113b68a31ee627ea,Rin Talvarin,2026-08-18 6:17 PM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_3ad690f07910f4ae55b37897,Rin Talvarin,2026-08-19 8:28 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_80dc33964105c9c984336f92,Rin Talvarin,2026-08-20 8:11 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_f8e33fb7483670b453b88d65,Rin Talvarin,2026-08-20 6:24 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1e64aa5270501e7781220824,Rin Talvarin,2026-08-21 3:59 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_9335e7549ece91808563c2ed,Rin Talvarin,2026-08-21 6:17 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_261089bd45c18e771afa32e1,Rin Talvarin,2026-08-24 4:04 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_28ba57ae40220200d29e8681,Rin Talvarin,2026-08-25 8:16 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_281c2cdfb34673a96ecf49b9,Rin Talvarin,2026-08-25 6:20 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_30f3342e256fdef89142aadc,Rin Talvarin,2026-08-26 8:23 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_5d9226a04ab9b62d138b32e7,Rin Talvarin,2026-08-27 6:11 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_b5c096b4d43bb6b93f01f9bf,Rin Talvarin,2026-08-28 8:33 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_e4c8000516ccfdd0614bcf5f,Rin Talvarin,2026-08-28 3:42 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_9e23cafc93d96a612cf28656,Rin Talvarin,2026-09-01 8:13 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_434b5fcc15e5ab0792c2bfea,Rin Talvarin,2026-09-03 8:16 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_aecefac7a35ba617b51d161f,Rin Talvarin,2026-09-07 8:20 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_b704caf72981bbe51f014b27,Rin Talvarin,2026-09-07 6:12 PM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_cb1e22db7a88da35d3001b6e,Rin Talvarin,2026-09-08 8:34 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_5aab4cbc857064aa07b2d286,Rin Talvarin,2026-09-08 4:02 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_57c4d451cb06418ba83a2cf5,Rin Talvarin,2026-09-09 8:10 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_b3a6c2e0dea70c9ad26d0637,Rin Talvarin,2026-09-09 6:32 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c8618a9db343f56b9eb0266d,Rin Talvarin,2026-09-10 6:35 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_ead4926b0bdcdfc5e57df245,Rin Talvarin,2026-09-11 8:28 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_edcb648debd5aeccca0558c6,Rin Talvarin,2026-09-11 3:50 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_8ca5965c991ff2d7497729dc,Rin Talvarin,2026-09-12 4:17 PM,MMA,2026-12-25 2:00 AM,,member_app_iOS
+sim_eb676ac6b0856824b934b6b7,Rin Talvarin,2026-09-14 8:34 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_cf5bb14b2f9a004d67af35c5,Rin Talvarin,2026-09-14 6:29 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_5b5df1ee130bd1fc17c910eb,Rin Talvarin,2026-09-15 3:51 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_2c47d46f4e4049ba7a27597d,Rin Talvarin,2026-09-15 6:18 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_b6c5ea093281c980b2717ffc,Rin Talvarin,2026-09-16 8:32 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_bae5dd1691c20cd14eba39a1,Rin Talvarin,2026-09-16 4:04 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_4342eb1c6f7a01ec2bea5d13,Rin Talvarin,2026-09-18 3:57 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_1f2b1bfcd9d09fde33e56219,Rin Talvarin,2026-09-21 8:28 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_f2d5784b839fc76ce8af4ae3,Rin Talvarin,2026-09-21 6:23 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_2c7bb10b4f1b70975ae7e9ec,Rin Talvarin,2026-09-22 8:30 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_38f838b5a7f53a72b8f63724,Rin Talvarin,2026-09-24 8:25 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_ac4261f4f51b317cf569293e,Rin Talvarin,2026-09-24 4:03 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_994522819532545f0023fc3f,Rin Talvarin,2026-09-25 3:55 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_9be6466b4137c404a422a87f,Rin Talvarin,2026-09-25 6:19 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a981ab6ab0d1dcb085b07368,Rin Talvarin,2026-09-26 9:44 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1ad7aa6ff26b6c3c0c04062c,Rin Talvarin,2026-09-26 4:20 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_91f049adf3984a41f716c8de,Rin Talvarin,2026-09-28 8:25 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_8d17761338d08926f3098392,Rin Talvarin,2026-09-28 6:10 PM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_fd15ea0446981c5e17048142,Rin Talvarin,2026-09-29 6:20 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_068eb844b2b3c65de90749af,Rin Talvarin,2026-09-30 8:27 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_fbd7db48f03f3ae82aed1a48,Rin Talvarin,2026-09-30 3:58 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_4cc6eb70ab8e55aa6140afde,Rin Talvarin,2026-10-01 8:23 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_c8d588ed39bb7b0bc353cae8,Rin Talvarin,2026-10-01 3:40 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_ff65094284c6555eed23910f,Rin Talvarin,2026-10-03 9:54 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_be061dd220abc9c0e5728a1c,Rin Talvarin,2026-10-03 11:55 AM,Open Mat - Grappling & Striking - Gi & No-Gi,2026-12-25 2:00 AM,,member_app_iOS
+sim_4547d7d2bb4e2339aa38e09f,Rin Talvarin,2026-10-05 8:35 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_eddad7591056cb3ed111bb12,Rin Talvarin,2026-10-05 3:45 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_51ad6b4bef1f14a17d22bb83,Rin Talvarin,2026-10-06 8:26 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_fe8874b38c559049c0670e24,Rin Talvarin,2026-10-06 4:05 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,member_app_iOS
+sim_bed9c6c908b149c448f4fc6d,Rin Talvarin,2026-10-07 3:58 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_ce36f68cb9d72ce5be53b870,Rin Talvarin,2026-10-12 6:13 PM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_8804c37daf207eb3dcb4d8c5,Rin Talvarin,2026-10-13 6:27 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_a6f33ce10ada6ff022664eaf,Rin Talvarin,2026-10-15 8:30 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_387379ddaf3a8d5704846eba,Rin Talvarin,2026-10-23 6:15 PM,Brazilian Jiu-Jitsu - NoGI - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a429f83e8b8cacd4fbbf6e86,Rin Talvarin,2026-10-30 8:21 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2a6911c9e40d881ab2b871c1,Rin Talvarin,2026-11-02 8:28 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_4a788deb8b030a35f9c425ae,Rin Talvarin,2026-11-02 6:10 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_91d592f8eec78aa3d7b32fdc,Rin Talvarin,2026-11-03 8:27 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1add765e9adb66a5175a6bb4,Rin Talvarin,2026-11-03 3:49 PM,MMA FIGHT TEAM - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_f0631feccef1c33ebb2d5491,Rin Talvarin,2026-11-06 8:22 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_977b4c2c14409499709fd896,Rin Talvarin,2026-11-09 8:28 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_73d2d91a450eb399002b0c08,Rin Talvarin,2026-11-09 6:32 PM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2a84eed5c5a311e208b56466,Rin Talvarin,2026-11-10 6:35 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_20262cae2c4c8e64d8fa845b,Rin Talvarin,2026-11-11 6:28 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2066878e9dd2e51b1a12ea40,Rin Talvarin,2026-11-12 8:11 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_f0c95f71e650a7aaeec4e082,Rin Talvarin,2026-11-13 8:30 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_76c32db6aa22569bc685f91b,Rin Talvarin,2026-11-13 6:34 PM,Brazilian Jiu-Jitsu - NoGI - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_fa95cf403b74c09fd3c94628,Rin Talvarin,2026-11-16 8:23 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c8543f3d453ca726dd6ecf60,Rin Talvarin,2026-11-18 8:16 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_3c9a99f7d292d4ae63ab9242,Rin Talvarin,2026-11-19 8:12 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_b5d7fb93966e46f9b8d01d40,Rin Talvarin,2026-11-19 6:15 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_6ece1a491e303f4b43a38e03,Rin Talvarin,2026-11-20 8:26 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a8c4aa4e169ee85376a328ce,Rin Talvarin,2026-11-20 6:23 PM,Brazilian Jiu-Jitsu - NoGI - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_be094b9a4ea8cfb603c26985,Rin Talvarin,2026-11-21 9:53 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_f03dfd92f8940162cb733269,Rin Talvarin,2026-11-23 8:24 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_67a3b4091dd01255b3629db5,Rin Talvarin,2026-11-23 6:25 PM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_79ba1ed6f0a2972e96af4814,Rin Talvarin,2026-11-25 6:19 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_53286d29ddc5ff359cd01aa4,Rin Talvarin,2026-11-27 8:21 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a4235f87386617e0b44c6537,Rin Talvarin,2026-11-27 6:11 PM,Brazilian Jiu-Jitsu - NoGI - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_22d40dba16608cfa076f785d,Rin Talvarin,2026-11-28 4:20 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_ee9f37a087d6b2b98c6aab7d,Rin Talvarin,2026-11-30 8:20 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_88b2d8ce2064f42da2160051,Rin Talvarin,2026-11-30 6:04 PM,MMA - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
+sim_59d6dc9e74dd4890c460d089,Rin Talvarin,2026-12-01 7:04 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_9563a279aa63757ca53d486a,Rin Talvarin,2026-12-02 6:52 PM,Brazilian Jiu-Jitsu - No Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_97d2c8b306a39982db576deb,Rin Talvarin,2026-12-03 6:24 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_db43cb3f2c4249183b92ff7d,Rin Talvarin,2026-12-04 6:56 PM,Brazilian Jiu-Jitsu - No Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c5085c6419c447c7566e712d,Rin Talvarin,2026-12-05 11:52 AM,Open Mat - Grappling & Striking - Gi & No-Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_e3049895bcb93952daa66847,Rin Talvarin,2026-12-05 3:32 PM,Brazilian Jiu-Jitsu - No Gi -All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_ed8bf992c1be99e55401466d,Rin Talvarin,2026-12-09 8:27 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_8654d5736fadeffe49e0857e,Rin Talvarin,2026-12-10 6:48 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_bd159881117a09965ac0f03b,Rin Talvarin,2026-12-12 11:50 AM,Open Mat - Grappling & Striking - Gi & No-Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_c7bd52a47f3bdb8b3c9ae9eb,Rin Talvarin,2026-12-15 8:17 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_1e9fe1c4367cc82326f080bc,Rin Talvarin,2026-12-16 6:42 PM,Brazilian Jiu-Jitsu - No Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_16578ab3be870de63fac56d9,Rin Talvarin,2026-12-17 8:34 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2d57bafe6eb6f6e410a910c8,Rin Talvarin,2026-12-17 6:43 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_e47fb5df3e414b0ee73bcae7,Rin Talvarin,2026-12-19 10:05 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_f464ed951ebbbd320406fea6,Rin Talvarin,2026-12-19 11:47 AM,Open Mat - Grappling & Striking - Gi & No-Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_c144376fa4e567a026eacccd,Rin Talvarin,2026-12-21 6:10 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_ee7b672b8af31b664e6bbeac,Rin Talvarin,2026-12-23 6:30 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d671a502b741127bdcb9d830,Rin Talvarin,2026-12-24 8:27 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_7c74741bd101557198b7e33c,Rin Talvarin,2026-12-24 6:25 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios

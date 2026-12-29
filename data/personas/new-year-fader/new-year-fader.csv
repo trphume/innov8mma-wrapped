@@ -1,0 +1,50 @@
+id,name,checkin_datetime,class,class_datetime,penalty_checkin,source
+sim_abdcc22f3655e0c9e32943d2,Owen Talbot,2026-01-05 6:15 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_1b0e317c276ba68db66c8064,Owen Talbot,2026-01-06 6:24 PM,Muay Thai,2026-12-25 2:00 AM,,member_app_iOS
+sim_82f9cb93bc4f1de94a3e7848,Owen Talbot,2026-01-09 6:33 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_ce3b75cf67b555a7f543723f,Owen Talbot,2026-01-10 4:18 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_3312fb68c1026080691902d1,Owen Talbot,2026-01-12 6:15 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_a1c6a4879f627c0c5e32582e,Owen Talbot,2026-01-13 6:23 PM,Muay Thai,2026-12-25 2:00 AM,,member_app_iOS
+sim_ea6763cfbdf45a8bb9836e99,Owen Talbot,2026-01-14 6:32 PM,Muay Thai,2026-12-25 2:00 AM,,member_app_iOS
+sim_25dcb5545716c24509f43987,Owen Talbot,2026-01-15 6:23 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_0034dd4b553c96519aef341e,Owen Talbot,2026-01-17 4:21 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_fe3db4f92e5ee2ef897b7945,Owen Talbot,2026-01-19 6:18 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_ebbed586bbb26d5a0a6bca7f,Owen Talbot,2026-01-21 6:34 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_4336076ffd2db5399fc41e4c,Owen Talbot,2026-01-22 6:21 PM,Muay Thai,2026-12-25 2:00 AM,,member_app_iOS
+sim_fc621d5415454d5435f004b9,Owen Talbot,2026-01-24 8:11 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_e28b03b7470181863675d294,Owen Talbot,2026-01-27 6:27 PM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_c281a5292af3aa2f7a2e1472,Owen Talbot,2026-01-29 6:27 PM,Muay Thai,2026-12-25 2:00 AM,,member_app_iOS
+sim_92b274a91dc301134c7feb83,Owen Talbot,2026-01-31 8:19 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_0b78bb2a9dd981f040b0364f,Owen Talbot,2026-02-02 6:31 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_f0f13b10666e4500e6c0d154,Owen Talbot,2026-02-03 6:10 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a24770a550d2bcd94d6f9ffc,Owen Talbot,2026-02-05 6:13 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_ee59f1062951373c9891b4b3,Owen Talbot,2026-02-07 9:45 AM,Brazilian Jiu-Jitsu - Gi & NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c33929d6ed68352db27eb15b,Owen Talbot,2026-02-10 6:32 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_e5b79625141d22da1006af94,Owen Talbot,2026-02-11 6:35 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_9a7b686d3e601682eca2f532,Owen Talbot,2026-02-14 4:10 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_895344f0054f80f6831971f5,Owen Talbot,2026-02-17 6:23 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_f6b187c739556024679c799b,Owen Talbot,2026-02-18 6:20 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_9892948b5a79501c3df08fa5,Owen Talbot,2026-02-21 4:16 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d4b6e2e6876536f74c38f4b7,Owen Talbot,2026-02-28 4:16 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_347c60ab8bda7715ca4d9903,Owen Talbot,2026-03-03 6:20 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_cdc87bf68e1a43e885d3c87a,Owen Talbot,2026-03-05 6:26 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_6621f6fcd9999706139da8d7,Owen Talbot,2026-03-07 4:31 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a309bf1784670550576904e7,Owen Talbot,2026-03-10 6:16 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_ad9dd4ca36eeff1d9afe13c3,Owen Talbot,2026-03-14 4:35 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_b199c68db18a66994cf3c13e,Owen Talbot,2026-03-18 6:30 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_c524b6189ef37c3825569482,Owen Talbot,2026-03-19 6:30 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a825db0093cb4602ac1e1707,Owen Talbot,2026-03-21 4:18 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_7beb3f46cd1014610abe68d4,Owen Talbot,2026-03-24 6:27 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_a09bc4ac0e9a628920bc225f,Owen Talbot,2026-03-31 6:16 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_35940f31b720337033f43937,Owen Talbot,2026-04-02 6:23 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_2c0107257984f9129dc39250,Owen Talbot,2026-04-07 6:23 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_4cead35f5568fc6dd7ad8df2,Owen Talbot,2026-04-08 6:11 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_d481fd423720143e37e7657c,Owen Talbot,2026-04-28 6:14 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_ab860c5f28faf1332fda5727,Owen Talbot,2026-04-30 6:23 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_e760d94981cc00c6a87b7b19,Owen Talbot,2026-05-07 6:14 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_dd07040544664b810b0b6cd0,Owen Talbot,2026-05-21 6:17 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_8c9311825c7ae5f9de68f668,Owen Talbot,2026-05-28 6:13 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_275f8a1dff9fb79acc820f56,Owen Talbot,2026-06-02 6:29 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_869e03f18087280ab84eb825,Owen Talbot,2026-06-27 9:48 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1a0e56d1dc0c1897902051b3,Owen Talbot,2026-07-09 6:26 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_c1337c524dd0b4cf4454d3b7,Owen Talbot,2026-11-07 9:42 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios

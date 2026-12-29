@@ -1,0 +1,56 @@
+id,name,checkin_datetime,class,class_datetime,penalty_checkin,source
+sim_652bdb2eb37ae373383bc4f8,Mika Soranen,2026-01-11 9:28 AM,Brazilian Jiu-Jitsu - Open Mat ,2026-12-25 2:00 AM,,member_app_iOS
+sim_6c01297ee32f157d0336a009,Mika Soranen,2026-01-14 8:27 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_59d7623672baf53ab6f28a33,Mika Soranen,2026-01-16 8:13 AM,Muay Thai,2026-12-25 2:00 AM,,staff_app_ios
+sim_1d34f928eab08f7d2e88e746,Mika Soranen,2026-01-29 8:30 AM,Brazilian Jiu-Jitsu - No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_5071e69ba989187506535e17,Mika Soranen,2026-02-02 6:24 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c5cf4f254b6a25af9f3e08d5,Mika Soranen,2026-02-05 7:17 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d16e60bab61523101351d7f2,Mika Soranen,2026-02-07 4:19 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_27853c1eef8499bc93d4a00f,Mika Soranen,2026-02-10 8:28 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_1dd4c1650465920abe7c85d7,Mika Soranen,2026-02-14 9:59 AM,Brazilian Jiu-Jitsu - Gi & NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_533b3b582acc0efdd77a0e61,Mika Soranen,2026-02-17 6:34 PM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_e27bb69c33fd7a9f41261078,Mika Soranen,2026-02-18 5:00 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,member_app_iOS
+sim_2e05c5cfe5751f4cc7a3e45f,Mika Soranen,2026-03-02 4:44 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_7dba157c4363b7ffc374d987,Mika Soranen,2026-03-05 6:35 PM,Brazilian Jiu-Jitsu - No Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_dc2d6743b695b9e0b24ec605,Mika Soranen,2026-03-21 9:59 AM,Brazilian Jiu-Jitsu - Gi & NoGi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_87515f10b46e98255b17e285,Mika Soranen,2026-04-06 8:28 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_cdae81dce3d4b82950f94bbf,Mika Soranen,2026-04-21 4:53 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_f5e44e94fd1fc4c7d31ea265,Mika Soranen,2026-04-22 5:01 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,member_app_iOS
+sim_3ac39a8cf9cda40cdd08fdae,Mika Soranen,2026-04-25 9:50 AM,Brazilian Jiu-Jitsu - Gi & NoGi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_33553674a77e1bf54a48eecf,Mika Soranen,2026-04-28 4:57 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_69fb3b44410905cc1c965082,Mika Soranen,2026-05-01 6:24 PM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_cbb11145c9a2ee7fa2cc58af,Mika Soranen,2026-05-02 4:34 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_e21e304d8c1be8c678756070,Mika Soranen,2026-05-25 8:10 AM,Brazilian Jiu-Jitsu - NoGi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_522549c5e52ab04fca081c75,Mika Soranen,2026-05-27 8:29 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_92dc2f60455dd29ae666c919,Mika Soranen,2026-05-29 8:10 AM,Brazilian Jiu-Jitsu - No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_370674a17fb0ff4fe4cbe028,Mika Soranen,2026-05-30 11:51 AM,Open Mat - Grappling - Gi & No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_fe1104931c086acd3467573e,Mika Soranen,2026-06-02 8:24 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_d164254d4c25c3b19ee1506b,Mika Soranen,2026-06-09 4:53 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_dedfe671258d0865b44f07ad,Mika Soranen,2026-06-12 8:20 AM,Brazilian Jiu-Jitsu - No Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_027bba16b5b27b483cf5536d,Mika Soranen,2026-06-29 8:25 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c35316369976f4fbb8607ed4,Mika Soranen,2026-06-30 7:20 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_16786c472c4eb8ff7fdbf7bc,Mika Soranen,2026-08-03 5:01 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_014f9393b90d101fd69c167f,Mika Soranen,2026-08-05 4:57 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,member_app_iOS
+sim_54e5ca7f78d97edecf63c1fb,Mika Soranen,2026-08-07 6:23 PM,Brazilian Jiu-Jitsu - NoGI - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c0addc914b536f0efde80f65,Mika Soranen,2026-08-13 4:47 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_c4b09e4f08f9df4f4594ed1d,Mika Soranen,2026-08-18 7:04 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_df94eb9bbf560ba6136efe93,Mika Soranen,2026-08-19 4:42 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_9b58bb1a6dce9adbdbd885a2,Mika Soranen,2026-08-22 11:51 AM,Open Mat - Grappling & Striking - Gi & No-Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_b924ddddf660474d7777af58,Mika Soranen,2026-09-03 8:19 AM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_885d643959bb88e8944c3a20,Mika Soranen,2026-09-08 4:46 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_09171f6f143d2f05950532e2,Mika Soranen,2026-09-09 4:47 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,member_app_iOS
+sim_347ad51706022d890a73e2aa,Mika Soranen,2026-09-10 4:58 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_47483632b327cb02e1b14f92,Mika Soranen,2026-09-12 11:50 AM,Open Mat - Grappling & Striking - Gi & No-Gi,2026-12-25 2:00 AM,,staff_app_ios
+sim_dee0ad054f32b657fe1a3767,Mika Soranen,2026-09-24 5:04 PM,Brazilian Jiu-Jitsu - No Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_a1ef7317931e6e6e78674639,Mika Soranen,2026-09-25 4:40 PM,Brazilian Jiu-Jitsu - Gi - Fundamentals,2026-12-25 2:00 AM,,staff_app_ios
+sim_240fa1053e1470ec7fe885a4,Mika Soranen,2026-10-13 6:25 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_859ccb0cbd3e122dcef8ab7b,Mika Soranen,2026-10-19 4:51 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_dab51a712951f0b1f7fc457f,Mika Soranen,2026-10-20 8:30 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_c5be97c5bd391e10853cb9ea,Mika Soranen,2026-11-06 8:35 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_cb680ffbf8428191da2cd74d,Mika Soranen,2026-11-07 11:53 AM,Open Mat - Grappling & Striking - Gi & No-Gi,2026-12-25 2:00 AM,,member_app_iOS
+sim_266821d571c435db1b56ab80,Mika Soranen,2026-11-17 6:10 PM,MMA,2026-12-25 2:00 AM,,staff_app_ios
+sim_d41004979d5b2577e8efef8c,Mika Soranen,2026-11-19 5:00 PM,Muay Thai - Beginners,2026-12-25 2:00 AM,,staff_app_ios
+sim_76ed781aacdbe675eb05c5ab,Mika Soranen,2026-11-20 8:28 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,member_app_iOS
+sim_3a838502b3eaaa92ec97789a,Mika Soranen,2026-12-17 7:06 AM,Brazilian Jiu-Jitsu - Gi - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_861c534f1112b92b5d0a5848,Mika Soranen,2026-12-19 10:01 AM,Muay Thai - All Levels,2026-12-25 2:00 AM,,staff_app_ios
+sim_33c5d61c5450d995fa2dd200,Mika Soranen,2026-12-23 5:42 PM,MMA - ALL LEVELS,2026-12-25 2:00 AM,,staff_app_ios
