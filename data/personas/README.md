@@ -8,7 +8,7 @@ Each folder holds:
 - `persona.json`: `{"name": "...", "summary": "one sentence"}`
 - `plan.mjs`: the script that lives out the year and writes `picks.json`
 - `picks.json`: `[{"start": "2026-03-02T18:30", "title": "Muay Thai - All Levels"}]`
-- `<slug>.csv`: the result, shaped like a real PushPress export
+- `<slug>.csv`: the result, shaped like a real PushPress export. Every `id` starts with `sim_`. A commit with rows that have no such id is refused, in a test as well
 
 Rebuild one with `node data/personas/<slug>/plan.mjs && node tools/persona.mjs build <slug>`.
 

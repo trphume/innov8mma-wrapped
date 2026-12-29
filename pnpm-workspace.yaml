@@ -5,8 +5,11 @@ minimumReleaseAge: 10080
 trustPolicy: no-downgrade
 
 # Install scripts are blocked. A package that has one stops the install until it is
-# listed under "allowBuilds" in this file.
+# listed here: true lets its script run, false installs it without.
 strictDepBuilds: true
+allowBuilds:
+  # `mise run setup` turns the git hooks on by itself.
+  lefthook: false
 
 # Write exact versions into package.json, and stop on a Node outside its "engines".
 saveExact: true

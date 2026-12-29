@@ -10,18 +10,37 @@
     "dev": "astro dev --open",
     "build": "astro build",
     "preview": "astro preview",
-    "check:types": "astro check"
+    "check": "pnpm run --no-bail --aggregate-output \"/^check:/\"",
+    "check:format": "prettier --check .",
+    "check:lint": "oxlint",
+    "check:types": "astro check",
+    "check:unused": "knip",
+    "check:private": "node tools/guard.ts",
+    "check:rules": "vitest run src",
+    "check:commit": "vitest run tools",
+    "check:browser": "astro build && playwright test"
   },
   "dependencies": {
     "@astrojs/react": "7.1.11",
     "astro": "7.5.3",
+    "papaparse": "5.7.2",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/papaparse": "5.5.3",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "typescript": "6.0.3"
+    "knip": "6.57.0",
+    "lefthook": "2.3.3",
+    "oxlint": "1.99.0",
+    "oxlint-tsgolint": "7.1.2000",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
   }
 }

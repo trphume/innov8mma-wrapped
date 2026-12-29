@@ -13,7 +13,7 @@ You need a Mac or Linux, and [mise](https://mise.jdx.dev/getting-started.html), 
 Then, in this folder:
 
 ```sh
-mise run setup   # installs the right Node, pnpm and packages
+mise run setup   # installs the right Node, pnpm, packages, commit checks and test browsers
 pnpm dev         # opens the page in your browser
 ```
 
@@ -21,14 +21,35 @@ The page is at `http://localhost:4321/p/innov8mma-wrapped/`. There is nothing at
 
 You only need the setup command again when the versions change.
 
+## Check it
+
+```sh
+pnpm check       # runs every check, and fails if one of them fails
+```
+
+| One check alone      | Looks at                                                                      |
+| -------------------- | ----------------------------------------------------------------------------- |
+| `pnpm check:format`  | Formatting. `pnpm exec prettier --write .` repairs it                         |
+| `pnpm check:lint`    | Likely mistakes                                                               |
+| `pnpm check:types`   | Types                                                                         |
+| `pnpm check:unused`  | Files, exports and packages that nothing uses                                 |
+| `pnpm check:private` | Keys, email addresses, private folders and real member exports                |
+| `pnpm check:rules`   | The rules, from a member's file to their result                               |
+| `pnpm check:commit`  | What happens at a commit, by making real ones in a copy of the project        |
+| `pnpm check:browser` | The built page, on a simulated iPhone, an Android phone and a desktop browser |
+
+A commit formats and lints the files it changes, and is refused if `check:private` finds something.
+
 ## What is in here
 
-| Folder | Holds |
-|---|---|
-| `src/pages` | The plain pages, built with Astro |
-| `src/app` | The React app, which runs only in the browser |
-| `data` | The gym's 2026 timetable, and invented members to test with. Nobody in there is real |
-| `tools` | The script that builds the invented members' files |
-| `docs` | Notes on where the timetable came from |
+| Folder      | Holds                                                                                |
+| ----------- | ------------------------------------------------------------------------------------ |
+| `src/pages` | The plain pages, built with Astro                                                    |
+| `src/app`   | The React app, which runs only in the browser                                        |
+| `src/rules` | The rules that turn a member's file into their result                                |
+| `e2e`       | The tests that open the built page in a browser                                      |
+| `data`      | The gym's 2026 timetable, and invented members to test with. Nobody in there is real |
+| `tools`     | The script that builds the invented members' files, and the guard on every commit    |
+| `docs`      | Notes on where the timetable came from                                               |
 
 The words this project uses are explained in [CONTEXT.md](CONTEXT.md).

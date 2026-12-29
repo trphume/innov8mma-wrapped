@@ -1,0 +1,14 @@
+# Without this, a missing Lefthook would let every commit through unchecked.
+assert_lefthook_installed: true
+
+# `mise exec` gives every commit the pinned tools, also in a terminal without mise turned on.
+pre-commit:
+  piped: true
+  jobs:
+    - name: nothing private
+      run: mise exec -- node tools/guard.ts
+    - name: format
+      run: mise exec -- node_modules/.bin/prettier --write --ignore-unknown {staged_files}
+      stage_fixed: true
+    - name: lint
+      run: mise exec -- node_modules/.bin/oxlint --no-error-on-unmatched-pattern {staged_files}

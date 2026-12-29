@@ -9,7 +9,12 @@ minimum_release_age = "7d"
 
 [tools]
 node = "26.15.1"
+betterleaks = "2.0.3"
 
 [tasks.setup]
-description = "Install the pinned Node, pnpm and packages"
-run = "pnpm install --frozen-lockfile"
+description = "Install the pinned tools, packages, commit checks and test browsers"
+run = [
+  "pnpm install --frozen-lockfile",
+  "pnpm exec lefthook install",
+  "pnpm exec playwright install --only-shell chromium webkit",
+]
