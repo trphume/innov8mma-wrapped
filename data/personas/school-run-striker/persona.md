@@ -9,6 +9,7 @@
 **Routine:** drop-off, then 8:30 on Tuesday and Thursday. Wednesday or Friday if something gets in the way.
 
 ## 2026
+
 - **5 Jan:** term starts, back to the usual two.
 - **27-30 Jan:** Teo has a stomach bug, then Marit catches it.
 - **16-20 Feb:** half-term, one class.

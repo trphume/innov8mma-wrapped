@@ -3,6 +3,7 @@
 29, freelance event producer in Bangkok. Trains Muay Thai to burn off stress and Brazilian Jiu-Jitsu because it is the one hour her phone stays in a locker. All-in or absent: when work is calm she books every evening she can, when a show is loading in she vanishes without guilt. Never a morning person.
 
 ## 2026
+
 - 6 Jan – 8 Feb: New Year restart. Mostly Muay Thai.
 - 9 Feb – 1 Mar: trade fair contract. Gone, bar one stress-relief class.
 - 2 – 29 Mar: quiet month, gets properly into gi classes, some double evenings.

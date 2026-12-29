@@ -26,14 +26,14 @@ The 2026 timetable is safe to build on.
 Check-in time has to choose when one normalised title runs more than once on a day. That happens 416 times, on 311 days, and never with kids classes. 411 are pairs and 5 are threes.
 
 | Smallest gap between starts | Times |
-|---|---|
-| 75 minutes | 52 |
-| 5 h 30 | 4 |
-| 6 h 30 | 43 |
-| 8 h | 5 |
-| 10 h | 282 |
-| 10 h 30 | 8 |
-| 11 h 15 | 22 |
+| --------------------------- | ----- |
+| 75 minutes                  | 52    |
+| 5 h 30                      | 4     |
+| 6 h 30                      | 43    |
+| 8 h                         | 5     |
+| 10 h                        | 282   |
+| 10 h 30                     | 8     |
+| 11 h 15                     | 22    |
 
 The 52 close ones are all `Brazilian Jiu-Jitsu - Gi - All Levels` at 7:15 to 8:15 and again at 8:30 to 10:00. They fall on 48 Tuesdays (3 Feb to 29 Dec) and 4 Thursdays (3 to 24 Dec).
 
@@ -55,45 +55,45 @@ There are 30 titles, or 24 after normalising. "Style" is what `art` returns and 
 
 ### Adults: 22 titles, 1,979 classes
 
-| Title | Classes | First | Last | Minutes | Style | Gi or no-gi |
-|---|---|---|---|---|---|---|
-| `Brazilian Jiu-Jitsu - Gi` | 27 | 1 Jan | 30 Jan | 60 x9, 90 x18 | jiu-jitsu | gi |
-| `Brazilian Jiu-Jitsu - GI` | 10 | 22 May | 24 Jul | 90 | jiu-jitsu | gi |
-| `Brazilian Jiu-Jitsu - Gi - All Levels` | 274 | 2 Feb | 29 Dec | 60 x104, 90 x170 | jiu-jitsu | gi |
-| `Brazilian Jiu-Jitsu - Gi - Fundamentals` | 172 | 2 Feb | 30 Dec | 60 | jiu-jitsu | gi |
-| `Brazilian Jiu-Jitsu - Gi & NoGi - All Levels` | 47 | 7 Feb | 26 Dec | 90 | jiu-jitsu | either |
-| `Brazilian Jiu-Jitsu - No Gi` | 43 | 1 Jan | 24 Jul | 90 | jiu-jitsu | no-gi |
-| `Brazilian Jiu-Jitsu - No Gi - All Levels` | 44 | 5 Feb | 30 Dec | 60 x12, 90 x32 | jiu-jitsu | no-gi |
-| `Brazilian Jiu-Jitsu - No Gi - Fundamentals` | 65 | 19 May | 29 Dec | 60 | jiu-jitsu | no-gi |
-| `Brazilian Jiu-Jitsu - No Gi -All Levels` | 4 | 5 Dec | 26 Dec | 90 | jiu-jitsu | no-gi |
-| `Brazilian Jiu-Jitsu - NoGi - All Levels` | 85 | 2 Feb | 30 Dec | 90 | jiu-jitsu | no-gi |
-| `Brazilian Jiu-Jitsu - NoGI - All Levels` | 18 | 31 Jul | 27 Nov | 90 | jiu-jitsu | no-gi |
-| `Brazilian Jiu-Jitsu - Open Mat ` | 4 | 4 Jan | 25 Jan | 90 | jiu-jitsu | either |
-| `MMA` | 173 | 1 Jan | 28 Nov | 90 | mma | either |
-| `MMA - ALL LEVELS` | 22 | 30 Nov | 30 Dec | 60 | mma | either |
-| `MMA FIGHT TEAM - ALL LEVELS` | 90 | 27 Jul | 27 Nov | 75 | mma | either |
-| `Muay Thai` | 58 | 1 Jan | 31 Jan | 90 | muay thai | either |
-| `Muay Thai - All Levels` | 568 | 2 Feb | 30 Dec | 90 | muay thai | either |
-| `Muay Thai - Beginners` | 237 | 2 Feb | 30 Dec | 75 | muay thai | either |
-| `Open Mat - Grappling - Gi & No Gi` | 6 | 16 May | 20 Jun | 60 x4, 120 x2 | open mat | either |
-| `Open Mat - Grappling & Striking - Gi & No-Gi` | 27 | 27 Jun | 26 Dec | 120 | open mat | either |
-| `Open Mat - Striking Session` | 4 | 16 May | 6 Jun | 60 | open mat | either |
-| `Wrestling - All Levels` | 1 | 30 Nov | 30 Nov | 60 | wrestling | either |
+| Title                                          | Classes | First  | Last   | Minutes          | Style     | Gi or no-gi |
+| ---------------------------------------------- | ------- | ------ | ------ | ---------------- | --------- | ----------- |
+| `Brazilian Jiu-Jitsu - Gi`                     | 27      | 1 Jan  | 30 Jan | 60 x9, 90 x18    | jiu-jitsu | gi          |
+| `Brazilian Jiu-Jitsu - GI`                     | 10      | 22 May | 24 Jul | 90               | jiu-jitsu | gi          |
+| `Brazilian Jiu-Jitsu - Gi - All Levels`        | 274     | 2 Feb  | 29 Dec | 60 x104, 90 x170 | jiu-jitsu | gi          |
+| `Brazilian Jiu-Jitsu - Gi - Fundamentals`      | 172     | 2 Feb  | 30 Dec | 60               | jiu-jitsu | gi          |
+| `Brazilian Jiu-Jitsu - Gi & NoGi - All Levels` | 47      | 7 Feb  | 26 Dec | 90               | jiu-jitsu | either      |
+| `Brazilian Jiu-Jitsu - No Gi`                  | 43      | 1 Jan  | 24 Jul | 90               | jiu-jitsu | no-gi       |
+| `Brazilian Jiu-Jitsu - No Gi - All Levels`     | 44      | 5 Feb  | 30 Dec | 60 x12, 90 x32   | jiu-jitsu | no-gi       |
+| `Brazilian Jiu-Jitsu - No Gi - Fundamentals`   | 65      | 19 May | 29 Dec | 60               | jiu-jitsu | no-gi       |
+| `Brazilian Jiu-Jitsu - No Gi -All Levels`      | 4       | 5 Dec  | 26 Dec | 90               | jiu-jitsu | no-gi       |
+| `Brazilian Jiu-Jitsu - NoGi - All Levels`      | 85      | 2 Feb  | 30 Dec | 90               | jiu-jitsu | no-gi       |
+| `Brazilian Jiu-Jitsu - NoGI - All Levels`      | 18      | 31 Jul | 27 Nov | 90               | jiu-jitsu | no-gi       |
+| `Brazilian Jiu-Jitsu - Open Mat `              | 4       | 4 Jan  | 25 Jan | 90               | jiu-jitsu | either      |
+| `MMA`                                          | 173     | 1 Jan  | 28 Nov | 90               | mma       | either      |
+| `MMA - ALL LEVELS`                             | 22      | 30 Nov | 30 Dec | 60               | mma       | either      |
+| `MMA FIGHT TEAM - ALL LEVELS`                  | 90      | 27 Jul | 27 Nov | 75               | mma       | either      |
+| `Muay Thai`                                    | 58      | 1 Jan  | 31 Jan | 90               | muay thai | either      |
+| `Muay Thai - All Levels`                       | 568     | 2 Feb  | 30 Dec | 90               | muay thai | either      |
+| `Muay Thai - Beginners`                        | 237     | 2 Feb  | 30 Dec | 75               | muay thai | either      |
+| `Open Mat - Grappling - Gi & No Gi`            | 6       | 16 May | 20 Jun | 60 x4, 120 x2    | open mat  | either      |
+| `Open Mat - Grappling & Striking - Gi & No-Gi` | 27      | 27 Jun | 26 Dec | 120              | open mat  | either      |
+| `Open Mat - Striking Session`                  | 4       | 16 May | 6 Jun  | 60               | open mat  | either      |
+| `Wrestling - All Levels`                       | 1       | 30 Nov | 30 Nov | 60               | wrestling | either      |
 
 `Brazilian Jiu-Jitsu - Open Mat ` has a space at the end. The copy keeps it, as the gym wrote it.
 
 ### Kids and juniors: 8 titles, 346 classes
 
-| Title | Classes | First | Last | Minutes | Style | Gi or no-gi |
-|---|---|---|---|---|---|---|
-| `Brazilian Jiu-Jitsu - GI (Age 8-16 Years)` | 48 | 3 Feb | 29 Dec | 60 | jiu-jitsu | gi |
-| `Brazilian Jiu-Jitsu - Juniors - Gi` | 31 | 1 Jan | 31 Jan | 60 | jiu-jitsu | gi |
-| `Brazilian Jiu-Jitsu - Juniors - Gi - Age 8-16 Years` | 47 | 7 Feb | 26 Dec | 60 | jiu-jitsu | gi |
-| `Brazilian Jiu-Jitsu Juniors - Gi` | 47 | 5 Feb | 24 Dec | 60 | jiu-jitsu | gi |
-| `Muay Thai Juniors` | 70 | 1 Jan | 29 Dec | 60 | muay thai | either |
-| `Muay Thai Juniors - Age 8-16 Years` | 47 | 7 Feb | 26 Dec | 60 | muay thai | either |
-| `Muay Thai Juniors (Age 8-16 Years)` | 47 | 5 Feb | 24 Dec | 60 | muay thai | either |
-| `Muay Thai Kids` | 9 | 3 Jan | 31 Jan | 60 | muay thai | either |
+| Title                                                 | Classes | First | Last   | Minutes | Style     | Gi or no-gi |
+| ----------------------------------------------------- | ------- | ----- | ------ | ------- | --------- | ----------- |
+| `Brazilian Jiu-Jitsu - GI (Age 8-16 Years)`           | 48      | 3 Feb | 29 Dec | 60      | jiu-jitsu | gi          |
+| `Brazilian Jiu-Jitsu - Juniors - Gi`                  | 31      | 1 Jan | 31 Jan | 60      | jiu-jitsu | gi          |
+| `Brazilian Jiu-Jitsu - Juniors - Gi - Age 8-16 Years` | 47      | 7 Feb | 26 Dec | 60      | jiu-jitsu | gi          |
+| `Brazilian Jiu-Jitsu Juniors - Gi`                    | 47      | 5 Feb | 24 Dec | 60      | jiu-jitsu | gi          |
+| `Muay Thai Juniors`                                   | 70      | 1 Jan | 29 Dec | 60      | muay thai | either      |
+| `Muay Thai Juniors - Age 8-16 Years`                  | 47      | 7 Feb | 26 Dec | 60      | muay thai | either      |
+| `Muay Thai Juniors (Age 8-16 Years)`                  | 47      | 5 Feb | 24 Dec | 60      | muay thai | either      |
+| `Muay Thai Kids`                                      | 9       | 3 Jan | 31 Jan | 60      | muay thai | either      |
 
 `adultClasses` removes exactly these eight titles and no adult class. The title alone is enough to spot them, which matters because an export has no `type`. With the filter on, an export from a junior member would match nothing.
 
@@ -127,16 +127,16 @@ Keep the title first and the type second, as `art` does now. Never read gi or no
 
 ## When the week changes
 
-| From | Classes a week (adult) | What changed |
-|---|---|---|
-| 1 Jan | 42 (28) | Classes on all seven days |
-| 1 Feb | 42 (36) | Sunday classes end. Nearly every class is renamed or moved. Levels appear in titles. Kids classes drop from 14 to 6 a week |
-| 15 May | 44 (38) | Saturday open mats begin, 12:00 and 13:00. For that Friday only, MMA replaces the 18:30 gi class |
-| 19 May | 44 (38) | Tuesday and Thursday 17:00 fundamentals go from gi to no-gi |
-| 13 Jun | 43 (37) | The two open mats become one of two hours. It is renamed on 27 Jun |
-| 27 Jul | 48 (42) | MMA fight team begins, weekdays at 16:00. Five other slots swap gi, no-gi or MMA |
-| 30 Nov | 48 (42) | Fight team and `MMA` end. `MMA - ALL LEVELS` begins, weekdays at 18:00. Evening jiu-jitsu moves to 19:00 and drops to 60 minutes. Saturday afternoon moves from 16:30 to 15:30, with no-gi in place of MMA. Thursday 8:30 goes from MMA to gi, Friday 8:30 from gi to no-gi |
-| 7 Dec | 48 (42) | Monday 19:00 is gi after one week of wrestling. Tuesday 19:00 goes from gi to no-gi |
+| From   | Classes a week (adult) | What changed                                                                                                                                                                                                                                                                |
+| ------ | ---------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1 Jan  | 42 (28)                | Classes on all seven days                                                                                                                                                                                                                                                   |
+| 1 Feb  | 42 (36)                | Sunday classes end. Nearly every class is renamed or moved. Levels appear in titles. Kids classes drop from 14 to 6 a week                                                                                                                                                  |
+| 15 May | 44 (38)                | Saturday open mats begin, 12:00 and 13:00. For that Friday only, MMA replaces the 18:30 gi class                                                                                                                                                                            |
+| 19 May | 44 (38)                | Tuesday and Thursday 17:00 fundamentals go from gi to no-gi                                                                                                                                                                                                                 |
+| 13 Jun | 43 (37)                | The two open mats become one of two hours. It is renamed on 27 Jun                                                                                                                                                                                                          |
+| 27 Jul | 48 (42)                | MMA fight team begins, weekdays at 16:00. Five other slots swap gi, no-gi or MMA                                                                                                                                                                                            |
+| 30 Nov | 48 (42)                | Fight team and `MMA` end. `MMA - ALL LEVELS` begins, weekdays at 18:00. Evening jiu-jitsu moves to 19:00 and drops to 60 minutes. Saturday afternoon moves from 16:30 to 15:30, with no-gi in place of MMA. Thursday 8:30 goes from MMA to gi, Friday 8:30 from gi to no-gi |
+| 7 Dec  | 48 (42)                | Monday 19:00 is gi after one week of wrestling. Tuesday 19:00 goes from gi to no-gi                                                                                                                                                                                         |
 
 Weeks that look unusual, starting on Monday:
 

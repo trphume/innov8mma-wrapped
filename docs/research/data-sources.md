@@ -12,14 +12,14 @@ The CSV alone is not enough, but the CSV plus the public calendar is. Every row 
 
 Columns: `id, name, checkin_datetime, class, class_datetime, penalty_checkin, source`
 
-| Column | Usable? | Notes |
-|---|---|---|
-| `checkin_datetime` | Yes | Bangkok local time, minute precision, `YYYY-MM-DD h:mm AM/PM` |
-| `class` | Yes, after cleaning | Free-text title, spelled as in the timetable that day. Spelling drifts: see [timetable-2026.md](timetable-2026.md) |
-| `class_datetime` | **No** | Every row holds the same moment, which is almost certainly the export time in UTC. If another export has real values here, use them for start times and stop using check-in time |
-| `penalty_checkin` | Empty so far | Meaning unconfirmed |
-| `source` | Barely | `staff_app_ios` or `member_app_iOS` |
-| `name` | Personal data | Never needs to leave the device |
+| Column             | Usable?             | Notes                                                                                                                                                                            |
+| ------------------ | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `checkin_datetime` | Yes                 | Bangkok local time, minute precision, `YYYY-MM-DD h:mm AM/PM`                                                                                                                    |
+| `class`            | Yes, after cleaning | Free-text title, spelled as in the timetable that day. Spelling drifts: see [timetable-2026.md](timetable-2026.md)                                                               |
+| `class_datetime`   | **No**              | Every row holds the same moment, which is almost certainly the export time in UTC. If another export has real values here, use them for start times and stop using check-in time |
+| `penalty_checkin`  | Empty so far        | Meaning unconfirmed                                                                                                                                                              |
+| `source`           | Barely              | `staff_app_ios` or `member_app_iOS`                                                                                                                                              |
+| `name`             | Personal data       | Never needs to leave the device                                                                                                                                                  |
 
 Members can export this themselves from the PushPress Members app: Profile, then Attendance, then the export or share arrow (top right or bottom right, depending on the version), then a date range and an email address. The report arrives by email. Source: steps supplied by the project owner on 25 Dec 2026; PushPress's [member app overview](https://help.pushpress.com/en/articles/3281785-member-app-overview) and [member app FAQ](https://pushpress.com/member-app-faq) describe the same flow.
 
@@ -36,14 +36,14 @@ Unknown: what a second member's export looks like, whether an export can contain
 
 History goes back to 8 Sep 2025. Nothing is returned before that.
 
-| From week of | Classes a week | What changed |
-|---|---|---|
-| 7 Sep 2025 | 8 | First published classes |
-| 19 Oct 2025 | 42 | Full timetable starts |
-| 1 Feb 2026 | 42 | Titles gain levels (`All Levels`, `Beginners`, `Fundamentals`) |
-| 26 Jul 2026 | 48 | MMA fight team classes added |
-| 29 Nov 2026 | 48 | `MMA` and `MMA FIGHT TEAM` end, `MMA - ALL LEVELS` begins |
-| 27 Dec 2026 | 24 | Holiday week |
+| From week of | Classes a week | What changed                                                   |
+| ------------ | -------------- | -------------------------------------------------------------- |
+| 7 Sep 2025   | 8              | First published classes                                        |
+| 19 Oct 2025  | 42             | Full timetable starts                                          |
+| 1 Feb 2026   | 42             | Titles gain levels (`All Levels`, `Beginners`, `Fundamentals`) |
+| 26 Jul 2026  | 48             | MMA fight team classes added                                   |
+| 29 Nov 2026  | 48             | `MMA` and `MMA FIGHT TEAM` end, `MMA - ALL LEVELS` begins      |
+| 27 Dec 2026  | 24             | Holiday week                                                   |
 
 The first download had 2,912 classes, from 8 Sep 2025 to 16 Jan 2027. Only its 2026 part was kept: `data/timetable-2026.json`, 2,325 classes. It has titles, types, times and zones, and no personal data.
 

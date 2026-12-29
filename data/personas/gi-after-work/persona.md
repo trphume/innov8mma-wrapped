@@ -9,6 +9,7 @@
 **Routine:** Monday evening, sometimes the 17:00 class because home is close. Most weeks one more evening, at 18:30. Prefers the gi, but takes whichever class is on.
 
 ## 2026
+
 - **6-27 Jan:** no jiu-jitsu on Monday evenings yet, so Tuesdays and Fridays.
 - **2 Feb:** Monday classes begin, and become the fixed point of the week.
 - **9-13 Feb:** building site.
