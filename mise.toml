@@ -1,0 +1,15 @@
+# Older versions of mise have known security flaws.
+min_version = "2026.12.17"
+
+[settings]
+# pnpm's version is written once, in package.json.
+idiomatic_version_file_enable_tools = ["pnpm"]
+lockfile = true
+minimum_release_age = "7d"
+
+[tools]
+node = "26.15.1"
+
+[tasks.setup]
+description = "Install the pinned Node, pnpm and packages"
+run = "pnpm install --frozen-lockfile"

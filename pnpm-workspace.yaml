@@ -1,0 +1,13 @@
+# A version must be public for seven days (in minutes) before it can be installed.
+minimumReleaseAge: 10080
+
+# Refuse a version that lost the proof of who published it.
+trustPolicy: no-downgrade
+
+# Install scripts are blocked. A package that has one stops the install until it is
+# listed under "allowBuilds" in this file.
+strictDepBuilds: true
+
+# Write exact versions into package.json, and stop on a Node outside its "engines".
+saveExact: true
+engineStrict: true
