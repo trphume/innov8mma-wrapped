@@ -1,11 +1,14 @@
 .DS_Store
 .claude/
 .scratch/
+CLAUDE.local.md
+docs/agents/
 .astro/
 .dev.vars*
 .env*
 !.env.example
 dist/
 node_modules/
+.playwright-cli/
 playwright-report/
 test-results/

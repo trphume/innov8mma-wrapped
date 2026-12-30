@@ -1,0 +1,3 @@
+# Private files that Claude Code copies into every worktree it makes.
+CLAUDE.local.md
+docs/agents/
