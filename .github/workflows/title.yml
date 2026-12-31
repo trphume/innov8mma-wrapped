@@ -18,7 +18,7 @@ jobs:
     timeout-minutes: 5
     permissions: {}
     steps:
-      - name: The title can become the history
+      - name: The title starts with a type and a colon
         env:
           TITLE: ${{ github.event.pull_request.title }}
         run: |

@@ -1,5 +1,5 @@
 name: Setup
-description: Installs the pinned tools and packages, as `mise run setup` does on a laptop
+description: Installs the same tools and packages as on a laptop, at the same versions
 
 runs:
   using: composite
