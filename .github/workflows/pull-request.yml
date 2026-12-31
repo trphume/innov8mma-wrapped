@@ -1,0 +1,111 @@
+name: Pull request
+
+on: pull_request
+
+# Nothing is allowed unless a job asks for it.
+permissions: {}
+
+# A new push makes the checks of the one before it pointless.
+concurrency:
+  group: pull-request-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  static:
+    name: Static
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Get the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the tools and packages
+        uses: $/.github/actions/setup
+      # Every check that no other job runs, so that a new one is never left out.
+      - name: Run the checks
+        run: pnpm run --no-bail --aggregate-output "/^check:(?!rules$|browser$)/"
+
+  rules:
+    name: Rules
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Get the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the tools and packages
+        uses: $/.github/actions/setup
+      - name: Test the rules
+        run: pnpm check:rules
+
+  build:
+    name: Build
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Get the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the tools and packages
+        uses: $/.github/actions/setup
+      - name: Build the site
+        run: pnpm build
+      - name: Check its size
+        run: pnpm size
+      - name: Hand the site to the next job
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: site
+          path: dist
+          if-no-files-found: error
+          retention-days: 7
+
+  e2e:
+    name: E2E
+    needs: build
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Get the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the tools and packages
+        uses: $/.github/actions/setup
+      - name: Install the test browsers
+        run: pnpm exec playwright install --with-deps --only-shell chromium webkit
+      - name: Get the site that was built
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: dist
+      - name: Test it in the browsers
+        run: pnpm exec playwright test
+
+  # The main branch asks for this one. GitHub counts a skipped job as passed, so it always runs,
+  # and only four times "success" is good enough.
+  all-green:
+    name: All green
+    if: always()
+    needs: [static, rules, build, e2e]
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions: {}
+    steps:
+      - name: Static, Rules, Build and E2E passed
+        env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "$RESULTS"
+          test "$RESULTS" = "success success success success"

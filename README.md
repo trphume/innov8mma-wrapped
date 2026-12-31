@@ -27,16 +27,19 @@ You only need the setup command again when the versions change.
 pnpm check       # runs every check, and fails if one of them fails
 ```
 
-| One check alone      | Looks at                                                                      |
-| -------------------- | ----------------------------------------------------------------------------- |
-| `pnpm check:format`  | Formatting. `pnpm exec prettier --write .` repairs it                         |
-| `pnpm check:lint`    | Likely mistakes                                                               |
-| `pnpm check:types`   | Types                                                                         |
-| `pnpm check:unused`  | Files, exports and packages that nothing uses                                 |
-| `pnpm check:private` | Keys, email addresses, private folders and real member exports                |
-| `pnpm check:rules`   | The rules, from a member's file to their result                               |
-| `pnpm check:commit`  | What happens at a commit, by making real ones in a copy of the project        |
-| `pnpm check:browser` | The built page, on a simulated iPhone, an Android phone and a desktop browser |
+| One check alone        | Looks at                                                                                  |
+| ---------------------- | ----------------------------------------------------------------------------------------- |
+| `pnpm check:format`    | Formatting. `pnpm exec prettier --write .` repairs it                                     |
+| `pnpm check:lint`      | Likely mistakes                                                                           |
+| `pnpm check:types`     | Types                                                                                     |
+| `pnpm check:unused`    | Files, exports and packages that nothing uses                                             |
+| `pnpm check:private`   | Keys, email addresses, private folders and real member exports                            |
+| `pnpm check:workflows` | Unsafe settings in the GitHub workflows                                                   |
+| `pnpm check:rules`     | The rules, from a member's file to their result, and that 95% of them is tested           |
+| `pnpm check:commit`    | What happens at a commit, by making real ones in a copy of the project                    |
+| `pnpm check:browser`   | The built page: its size, then a simulated iPhone, an Android phone and a desktop browser |
+
+GitHub runs the same checks on every pull request. If one is red, it cannot be merged. The size limits are in `.size-limit.ts`.
 
 A commit formats and lints the files it changes, and is refused if `check:private` finds something.
 
@@ -51,5 +54,6 @@ A commit formats and lints the files it changes, and is refused if `check:privat
 | `data`      | The gym's 2026 timetable, and invented members to test with. Nobody in there is real |
 | `tools`     | The script that builds the invented members' files, and the guard on every commit    |
 | `docs`      | Notes on where the timetable came from                                               |
+| `.github`   | The checks on every pull request, and the weekly package updates                     |
 
 The words this project uses are explained in [CONTEXT.md](CONTEXT.md).

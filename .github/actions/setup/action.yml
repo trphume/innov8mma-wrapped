@@ -1,0 +1,13 @@
+name: Setup
+description: Installs the pinned tools and packages, as `mise run setup` does on a laptop
+
+runs:
+  using: composite
+  steps:
+    - name: Install the pinned tools
+      uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
+      with:
+        version: 2026.12.17
+    - name: Install the packages
+      shell: bash
+      run: pnpm install --frozen-lockfile

@@ -12,6 +12,13 @@ test('a file without the needed columns is refused as a wrong file', () => {
   });
 });
 
+test('an empty file is refused as a wrong file', () => {
+  expect(applyRules('', timetable, '2026-12-25')).toEqual({
+    kind: 'refused',
+    reason: 'wrong-file',
+  });
+});
+
 test("an invented member's file is not refused", () => {
   const csv = readFileSync('data/personas/gi-after-work/gi-after-work.csv', 'utf8');
 

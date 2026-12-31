@@ -10,6 +10,7 @@ minimum_release_age = "7d"
 [tools]
 node = "26.15.1"
 betterleaks = "2.0.3"
+zizmor = "1.33.1"
 
 [tasks.setup]
 description = "Install the pinned tools, packages, commit checks and test browsers"

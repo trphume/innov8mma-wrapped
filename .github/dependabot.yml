@@ -1,0 +1,32 @@
+version: 2
+
+# A version is offered once it has been public for seven days. pnpm-workspace.yaml refuses it before.
+# The tools in mise.toml are not known to Dependabot, and are updated by hand.
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: chore
+    groups:
+      packages:
+        update-types: [minor, patch]
+    ignore:
+      # Astro's checker does not accept TypeScript 7 yet.
+      - dependency-name: typescript
+        update-types: ['version-update:semver-major']
+
+  - package-ecosystem: github-actions
+    directories: [/, /.github/actions/setup]
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: chore
+    groups:
+      actions:
+        patterns: ['*']

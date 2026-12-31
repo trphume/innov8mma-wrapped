@@ -8,6 +8,8 @@ const url = `http://localhost:${PORT}/p/innov8mma-wrapped/`;
 export default defineConfig({
   testDir: 'e2e',
   fullyParallel: true,
+  // A forgotten `test.only` would skip all other tests without a word.
+  forbidOnly: Boolean(process.env['CI']),
   use: { baseURL: url },
   projects: [
     { name: 'iPhone', use: devices['iPhone 17'] },
