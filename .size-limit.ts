@@ -17,6 +17,6 @@ export default [
   {
     name: 'Rounds and card script',
     path: 'dist/_astro/*.js',
-    limit: '150 kB',
+    limit: '15 kB',
   },
 ] satisfies SizeLimitConfig;
