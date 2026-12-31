@@ -22,5 +22,5 @@ test('an empty file is refused as a wrong file', () => {
 test("an invented member's file is not refused", () => {
   const csv = readFileSync('data/personas/gi-after-work/gi-after-work.csv', 'utf8');
 
-  expect(applyRules(csv, timetable, '2026-12-25').kind).toBe('refused');
+  expect(applyRules(csv, timetable, '2026-12-25').kind).toBe('accepted');
 });
