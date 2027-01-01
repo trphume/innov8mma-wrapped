@@ -24,6 +24,6 @@ jobs:
         run: |
           types='build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test'
           if [[ ! "$TITLE" =~ ^($types)(\([a-z0-9-]+\))?!?:\ [^[:space:]] ]]; then
-            echo "::error::Start the title with one of $types, a colon and a space. For example: feat: run every check with one command"
+            echo "::error::Start the title with one of $types, a colon and a space. For example: feat: add release job with rollback + smoke test"
             exit 1
           fi

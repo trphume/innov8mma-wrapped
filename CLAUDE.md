@@ -31,5 +31,5 @@ Adding a package needs the owner's approval, also for a development tool or a on
 ## Changes
 
 - One change becomes one short branch and one pull request. Push with the branch's name written out: `git push -u origin name-of-the-branch`.
-- The pull request's title becomes the history, so write it like the commits so far: `feat: run every check with one command`.
+- The pull request's title becomes the history, so name what was added or changed, in plain technical words: `feat: add release job with rollback + smoke test`. Older titles describe the effect instead. Do not copy them.
 - Only the owner merges, changes the main branch, forces a push or skips the checks on a commit.
