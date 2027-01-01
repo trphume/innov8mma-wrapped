@@ -259,7 +259,6 @@ jobs:
       - name: Test the live address
         env:
           SITE_URL: https://phume.mtsrk.com/p/innov8mma-wrapped/
-          RELEASE: broken-on-purpose
         run: |
           # For a few seconds it still shows the version before. If that never ends, the test says so.
           for _ in {1..30}; do
