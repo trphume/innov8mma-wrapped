@@ -9,6 +9,7 @@
   "scripts": {
     "dev": "astro dev --open",
     "build": "astro build",
+    "size": "size-limit",
     "preview": "astro preview",
     "check": "pnpm run --no-bail --aggregate-output \"/^check:/\"",
     "check:format": "prettier --check .",
@@ -16,9 +17,10 @@
     "check:types": "astro check",
     "check:unused": "knip",
     "check:private": "node tools/guard.ts",
-    "check:rules": "vitest run src",
+    "check:workflows": "zizmor --offline .github",
+    "check:rules": "vitest run src --coverage",
     "check:commit": "vitest run tools",
-    "check:browser": "astro build && playwright test"
+    "check:browser": "astro build && size-limit && playwright test"
   },
   "dependencies": {
     "@astrojs/react": "7.1.11",
@@ -30,16 +32,19 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@playwright/test": "1.66.1",
+    "@size-limit/file": "14.3.0",
     "@types/node": "26.6.12",
     "@types/papaparse": "5.5.3",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.2",
     "knip": "6.57.0",
     "lefthook": "2.3.3",
     "oxlint": "1.99.0",
     "oxlint-tsgolint": "7.1.2000",
     "prettier": "3.10.3",
     "prettier-plugin-astro": "1.1.2",
+    "size-limit": "14.3.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   }

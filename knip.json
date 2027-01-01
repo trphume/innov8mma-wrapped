@@ -1,5 +1,5 @@
 {
   "$schema": "./node_modules/knip/schema.json",
   "entry": ["tools/*.{ts,mjs}", "data/personas/*/plan.mjs"],
-  "ignoreBinaries": ["betterleaks"]
+  "ignoreBinaries": ["betterleaks", "zizmor"]
 }
