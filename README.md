@@ -47,7 +47,7 @@ A commit formats and lints the files it changes, and is refused if `check:privat
 
 ## Release it
 
-Merging a pull request is the whole release. GitHub runs the checks again and uploads the build without showing it to anyone. If it works, it goes to <https://phume.mtsrk.com/p/innov8mma-wrapped/> and is tested there once more. If that last test fails, the version before comes back by itself, and GitHub sends an email to whoever merged.
+Merging a pull request is the whole release. GitHub runs the checks again, uploads the build and tests it at an address of its own. If it works, visitors get it at <https://phume.mtsrk.com/p/innov8mma-wrapped/>, where it is tested once more. If that last test fails, the version before comes back by itself. Whoever merged gets an email from GitHub about every release that fails, if their notification settings allow it.
 
 A release has no number. Its name is its commit, which is in the page as `<meta name="release">` and at Cloudflare as the tag of the version. An older version can also be brought back by hand, under Deployments of the Worker `innov8mma-wrapped`.
 

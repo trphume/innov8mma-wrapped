@@ -9,17 +9,17 @@ on:
 # Nothing is allowed unless a job asks for it.
 permissions: {}
 
-# A new push to a pull request makes the checks of the one before it pointless. A release is never
-# stopped halfway: the next one waits for it, and if more are waiting, only the newest is kept.
+# A new push to a pull request makes the checks of the one before it pointless. After a merge nothing
+# is stopped, so there every run has a group of its own.
 concurrency:
-  group: >-
-    ${{ github.event_name == 'pull_request'
-    && format('pull-request-{0}', github.event.pull_request.number) || 'release' }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: pull-request-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 
 env:
-  # The build writes it into the page, and the browser tests look for it there.
+  # The commit. The build writes it into the page, and the browser tests look for it there.
   RELEASE: ${{ github.event.pull_request.head.sha || github.sha }}
+  # The same as `base` in astro.config.ts, with a slash at the end.
+  BASE: /p/innov8mma-wrapped/
 
 jobs:
   static:
@@ -106,7 +106,7 @@ jobs:
 
   # Puts that same build online. All green does not wait for it, because it cannot run for everyone:
   # updates from Dependabot and copies of this repository do not get the token. clean-up.yml deletes
-  # the preview, and has the same condition and the same name for it.
+  # the preview. It has the same condition about pull requests, and the same name for the preview.
   preview:
     name: Preview
     needs: build
@@ -149,8 +149,8 @@ jobs:
             exit 1
           fi
           upload=$(jq --raw-output '.deployment_urls[0]' <<< "$answer")
-          echo "link=$link/p/innov8mma-wrapped/" >> "$GITHUB_OUTPUT"
-          echo "upload=$upload/p/innov8mma-wrapped/" >> "$GITHUB_OUTPUT"
+          echo "link=$link$BASE" >> "$GITHUB_OUTPUT"
+          echo "upload=$upload$BASE" >> "$GITHUB_OUTPUT"
       - name: Put the link on the pull request
         env:
           GH_TOKEN: ${{ github.token }}
@@ -183,14 +183,18 @@ jobs:
           echo "$RESULTS"
           test "$RESULTS" = "success success success success"
 
-  # Puts that same build on the live address. It is tested before anyone can see it, and if it does
-  # not work on the live address after all, the version before it comes back.
+  # Puts that same build on the live address. It is tested before visitors get it, and if it does not
+  # work on the live address after all, the version before it comes back.
   release:
     name: Release
     needs: all-green
     if: github.event_name == 'push'
     runs-on: ubuntu-26.04
     timeout-minutes: 15
+    # One release at a time, and none is stopped or left out.
+    concurrency:
+      group: release
+      queue: max
     permissions:
       contents: read
     env:
@@ -210,8 +214,8 @@ jobs:
         with:
           name: site
           path: dist
-      # What Cloudflare answers to some of these commands holds the owner's email address, and everyone
-      # can read this log. So the answers are never printed. Errors still are.
+      # Everyone can read this log, and the answers about deployments hold the owner's email address.
+      # So those are never printed, here and below. Errors still are.
       - name: Look at what is online now
         id: before
         env:
@@ -224,7 +228,7 @@ jobs:
           commit=$(jq --raw-output '.annotations["workers/tag"] // empty' <<< "$answer")
           echo "Version $version, commit ${commit:-unknown}"
           echo "version=$version" >> "$GITHUB_OUTPUT"
-          # Releases wait for each other, but someone can still run an old one again.
+          # An older commit can still come last, for example when someone runs its release again.
           if [[ -n "$commit" ]]; then
             order=$(gh api "repos/$GITHUB_REPOSITORY/compare/$commit...$RELEASE" --jq .status)
             if [[ "$order" == behind ]]; then
@@ -239,11 +243,17 @@ jobs:
           WRANGLER_OUTPUT_FILE_PATH: ${{ runner.temp }}/upload.json
         run: |
           pnpm exec cf workers versions create ./dist --tag "$RELEASE"
-          jq --raw-output 'select(.type == "version-upload")
-            | "version=\(.version_id)", "address=\(.preview_url)/p/innov8mma-wrapped/"' \
-            "$WRANGLER_OUTPUT_FILE_PATH" >> "$GITHUB_OUTPUT"
+          answer=$(jq 'select(.type == "version-upload")' "$WRANGLER_OUTPUT_FILE_PATH")
+          address=$(jq --raw-output '.preview_url // empty' <<< "$answer")
+          if [[ -z "$address" ]]; then
+            echo "::error::The upload has no address. Open this Worker in Cloudflare's dashboard and turn on Preview under Worker URL."
+            exit 1
+          fi
+          echo "version=$(jq --raw-output .version_id <<< "$answer")" >> "$GITHUB_OUTPUT"
+          echo "address=$address$BASE" >> "$GITHUB_OUTPUT"
       # Its address is new, so it may need more than one try.
       - name: Test it
+        timeout-minutes: 5
         env:
           SITE_URL: ${{ steps.upload.outputs.address }}
         run: pnpm exec playwright test open --project Android --retries 3
@@ -256,7 +266,10 @@ jobs:
         run: |
           pnpm exec cf workers deployments create --worker innov8mma-wrapped --strategy percentage \
             --versions "[{\"version_id\":\"$VERSION\",\"percentage\":100}]" > /dev/null
+      # Its own time limit makes a test that hangs a failure. The limit of the whole job would cancel
+      # it, and GitHub may not send an email about that.
       - name: Test the live address
+        timeout-minutes: 5
         env:
           SITE_URL: https://phume.mtsrk.com/p/innov8mma-wrapped/
         run: |
@@ -274,4 +287,4 @@ jobs:
         run: |
           pnpm exec cf workers deployments create --worker innov8mma-wrapped --strategy percentage \
             --versions "[{\"version_id\":\"$VERSION\",\"percentage\":100}]" > /dev/null
-          echo "::error::This release did not work on the live address. Version $VERSION is back."
+          echo "::error::The release did not get through its last steps. Version $VERSION is back."
