@@ -45,6 +45,27 @@ GitHub also puts the build of each pull request online and writes the link on th
 
 A commit formats and lints the files it changes, and is refused if `check:private` finds something.
 
+## Release it
+
+Merging a pull request is the whole release. GitHub runs the checks again, uploads the build and tests it at an address of its own. If it works, visitors get it at <https://phume.mtsrk.com/p/innov8mma-wrapped/>, where it is tested once more. If that last test fails, the version before comes back by itself. Whoever merged gets an email from GitHub about every release that fails, if their notification settings allow it.
+
+Both times it is the same smoke test, `e2e/open.spec.ts`, in a simulated Android phone. It checks that:
+
+- the page opens and the app starts
+- the page is from the commit that was just released
+- links still work with text added by another app, such as `?fbclid=abc`, and without the last slash
+- the page and everything it loads are sent with the headers in `public/_headers`, which also hide the app from search engines
+
+The last point fails if Cloudflare's Web Analytics is turned on for the domain, because it adds a script of its own to every page. The app should not have one, so leave it off.
+
+To run the smoke test by hand, with the commit that is online:
+
+```sh
+SITE_URL=https://phume.mtsrk.com/p/innov8mma-wrapped/ RELEASE=the-whole-commit pnpm exec playwright test open
+```
+
+A release has no number. Its name is its commit. The build writes it into the page as `<meta name="release">`, which visitors do not see, and Cloudflare has it as the tag of the version. An older version can also be brought back by hand, under Deployments of the Worker `innov8mma-wrapped`.
+
 ## What is in here
 
 | Folder      | Holds                                                                                |
@@ -57,6 +78,6 @@ A commit formats and lints the files it changes, and is refused if `check:privat
 | `data`      | The gym's 2026 timetable, and invented members to test with. Nobody in there is real |
 | `tools`     | The script that builds the invented members' files, and the guard on every commit    |
 | `docs`      | Notes on where the timetable came from                                               |
-| `.github`   | The checks and the preview of every pull request, and the weekly package updates     |
+| `.github`   | The checks, previews and releases, and the weekly package updates                    |
 
 The words this project uses are explained in [CONTEXT.md](CONTEXT.md).

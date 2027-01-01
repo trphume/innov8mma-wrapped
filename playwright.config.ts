@@ -3,7 +3,7 @@ import { defineConfig, devices } from '@playwright/test';
 // Its own port, so that a page left open by `pnpm dev` is never tested by mistake.
 const PORT = 4322;
 const localUrl = `http://localhost:${PORT}/p/innov8mma-wrapped/`;
-// The address of a site that is already online, with a slash at the end.
+// The address of a site that is already online, with a slash at the end. Set RELEASE to its commit too.
 const onlineUrl = process.env['SITE_URL'];
 
 /**
