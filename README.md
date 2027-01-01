@@ -41,7 +41,7 @@ pnpm check       # runs every check, and fails if one of them fails
 
 GitHub runs the same checks on every pull request, and looks at its title. If one is red, it cannot be merged. The size limits are in `.size-limit.ts`.
 
-GitHub also puts the build of each pull request online and writes the link on the pull request, so that it can be tried on a phone. This works for branches of this repository, not for copies of it or for Dependabot. This check is called Preview, and it is the only one that may be red when merging. Closing the pull request takes the preview down.
+GitHub also puts the build of each pull request online and writes the link on the pull request, so that it can be tried on a phone. This works for branches of this repository, not for copies of it or for Dependabot. This check is called Preview, and a red one does not stop a merge. Closing the pull request takes the preview down.
 
 A commit formats and lints the files it changes, and is refused if `check:private` finds something.
 
