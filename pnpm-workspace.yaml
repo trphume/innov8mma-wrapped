@@ -13,6 +13,12 @@ allowBuilds:
   # Comes with `cf`. The script only makes workerd start faster, and nothing here starts it.
   workerd: false
 
+# A security fix that the package above it does not ask for yet. Take it out once it does.
+overrides:
+  # miniflare comes with `cf` and asks for exactly 8.23.1, which has two known ways to be crashed or
+  # frozen from outside.
+  'miniflare>ws': 8.23.4
+
 # Write exact versions into package.json, and stop on a Node outside its "engines".
 saveExact: true
 engineStrict: true
