@@ -1,5 +1,7 @@
 name: Clean up
 
+# GitHub does not start this for a pull request that has a merge conflict. Its preview stays until
+# there are 100 of them, when Cloudflare deletes the oldest by itself.
 on:
   pull_request:
     types: [closed]
