@@ -4,7 +4,7 @@ name: Check and release
 on:
   pull_request:
   push:
-    branches: [main, 10-automatic-release]
+    branches: [main]
 
 # Nothing is allowed unless a job asks for it.
 permissions: {}
