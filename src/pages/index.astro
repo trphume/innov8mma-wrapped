@@ -1,4 +1,5 @@
 ---
+import { RELEASE } from 'astro:env/client';
 import { App } from '../app/App';
 ---
 
@@ -7,6 +8,7 @@ import { App } from '../app/App';
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
+    <meta name="release" content={RELEASE} />
     <title>Unofficial INNOV8 MMA wrapped</title>
   </head>
   <body>

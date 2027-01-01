@@ -9,6 +9,27 @@ test('the page opens and the app starts', async ({ page }) => {
   await expect(page.getByText('Coming soon.')).toBeVisible();
 });
 
+test('the page says which commit it was built from', async ({ page }) => {
+  await page.goto('');
+
+  const release = page.locator('meta[name="release"]');
+  await expect(release).toHaveAttribute('content', process.env['RELEASE'] ?? 'local');
+});
+
+test('a link with text added by another app still opens the app', async ({ page }) => {
+  await page.goto('?fbclid=abc&utm_source=facebook');
+
+  await expect(page.getByText('Coming soon.')).toBeVisible();
+});
+
+test('a link without the last slash opens the app too', async ({ page, baseURL }) => {
+  test.skip(!process.env['SITE_URL'], 'Cloudflare adds the slash, so the site has to be online');
+
+  await page.goto(`${baseURL?.replace(/\/$/, '')}?fbclid=abc`);
+
+  await expect(page.getByText('Coming soon.')).toBeVisible();
+});
+
 test('everything is sent with the headers in public/_headers', async ({ page }) => {
   test.skip(!process.env['SITE_URL'], 'Cloudflare sends the headers, so the site has to be online');
   const responses: Response[] = [];
