@@ -129,7 +129,8 @@ jobs:
           NAME: pr-${{ github.event.pull_request.number }}
         run: |
           address=$(pnpm exec cf previews deploy ./dist --preview-name "$NAME" |
-            tee /dev/stderr | jq --exit-status --raw-output '.preview_urls[0]')
+            tee /dev/stderr | jq --exit-status --raw-output '.preview_urls[0] //
+              error("It has no address. Turn on Preview for this Worker at workers.dev.")')
           echo "url=$address/p/innov8mma-wrapped/" >> "$GITHUB_OUTPUT"
       - name: Open it in a browser
         env:
