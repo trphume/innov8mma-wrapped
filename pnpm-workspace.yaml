@@ -10,6 +10,8 @@ strictDepBuilds: true
 allowBuilds:
   # `mise run setup` turns the git hooks on by itself.
   lefthook: false
+  # Comes with `cf`. It only speeds up a local server that nothing here starts.
+  workerd: false
 
 # Write exact versions into package.json, and stop on a Node outside its "engines".
 saveExact: true

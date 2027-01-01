@@ -1,0 +1,3 @@
+# Hides the app from search engines until it is launched.
+/p/innov8mma-wrapped/*
+  X-Robots-Tag: noindex

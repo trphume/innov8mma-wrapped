@@ -93,6 +93,58 @@ jobs:
       - name: Test it in the browsers
         run: pnpm exec playwright test
 
+  # Puts that same build online. All green does not wait for it, because it cannot run for everyone:
+  # updates from Dependabot and copies of this repository do not get the token.
+  preview:
+    name: Preview
+    needs: build
+    if: >-
+      github.event.pull_request.user.login != 'dependabot[bot]' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-26.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Get the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the tools and packages
+        uses: $/.github/actions/setup
+      - name: Install a test browser
+        run: pnpm exec playwright install --with-deps --only-shell chromium
+      - name: Get the site that was built
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: site
+          path: dist
+      - name: Put it online
+        id: upload
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CF_SEND_TELEMETRY: 'false'
+          NAME: pr-${{ github.event.pull_request.number }}
+        run: |
+          address=$(pnpm exec cf previews deploy ./dist --preview-name "$NAME" |
+            tee /dev/stderr | jq --exit-status --raw-output '.preview_urls[0]')
+          echo "url=$address/p/innov8mma-wrapped/" >> "$GITHUB_OUTPUT"
+      - name: Open it in a browser
+        env:
+          SITE_URL: ${{ steps.upload.outputs.url }}
+        run: pnpm exec playwright test open --project Android
+      - name: Put the link on the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.pull_request.number }}
+          COMMIT: ${{ github.event.pull_request.head.sha }}
+          SITE_URL: ${{ steps.upload.outputs.url }}
+        run: |
+          gh pr comment "$NUMBER" --edit-last --create-if-none \
+            --body "Preview of ${COMMIT::7}: $SITE_URL"
+
   # The main branch asks for this one. GitHub counts a skipped job as passed, so it always runs,
   # and only four times "success" is good enough.
   all-green:
