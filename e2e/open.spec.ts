@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, type Response, test } from '@playwright/test';
 
 test('the page opens and the app starts', async ({ page }) => {
   const response = await page.goto('');
@@ -9,15 +9,19 @@ test('the page opens and the app starts', async ({ page }) => {
   await expect(page.getByText('Coming soon.')).toBeVisible();
 });
 
-test('search engines are told not to list anything', async ({ page }) => {
+test('everything is sent with the headers in public/_headers', async ({ page }) => {
   test.skip(!process.env['SITE_URL'], 'Cloudflare sends the headers, so the site has to be online');
-  const listed: string[] = [];
-  page.on('response', (response) => {
-    if (!response.headers()['x-robots-tag']?.includes('noindex')) listed.push(response.url());
-  });
+  const responses: Response[] = [];
+  page.on('response', (response) => responses.push(response));
 
   await page.goto('');
   await expect(page.getByText('Coming soon.')).toBeVisible();
 
-  expect(listed).toEqual([]);
+  for (const response of responses) {
+    expect.soft(response.headers(), response.url()).toMatchObject({
+      // Cloudflare adds this one to every preview by itself, so there it proves nothing.
+      'x-robots-tag': expect.stringContaining('noindex'),
+      'x-content-type-options': 'nosniff',
+    });
+  }
 });

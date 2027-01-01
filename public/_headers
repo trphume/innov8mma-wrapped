@@ -1,3 +1,5 @@
-# Hides the app from search engines until it is launched.
 /p/innov8mma-wrapped/*
+  # Hides the app from search engines until it is launched.
   X-Robots-Tag: noindex
+  # Stops browsers from guessing what kind of file something is.
+  X-Content-Type-Options: nosniff
