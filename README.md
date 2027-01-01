@@ -41,7 +41,7 @@ pnpm check       # runs every check, and fails if one of them fails
 
 GitHub runs the same checks on every pull request, and looks at its title. If one is red, it cannot be merged. The size limits are in `.size-limit.ts`.
 
-It also puts the build of each pull request online and writes the link on the pull request, so that it can be tried on a phone. This works for branches of this repository, not for copies of it or for Dependabot. Closing the pull request takes its preview down.
+GitHub also puts the build of each pull request online and writes the link on the pull request, so that it can be tried on a phone. This works for branches of this repository, not for copies of it or for Dependabot. This check is called Preview, and it is the only one that may be red when merging. Closing the pull request takes the preview down.
 
 A commit formats and lints the files it changes, and is refused if `check:private` finds something.
 
@@ -52,7 +52,7 @@ A commit formats and lints the files it changes, and is refused if `check:privat
 | `src/pages` | The plain pages, built with Astro                                                    |
 | `src/app`   | The React app, which runs only in the browser                                        |
 | `src/rules` | The rules that turn a member's file into their result                                |
-| `public`    | Files that go online as they are: for now, the headers that Cloudflare sends         |
+| `public`    | The headers that Cloudflare sends with every page and file                           |
 | `e2e`       | The tests that open the built page in a browser                                      |
 | `data`      | The gym's 2026 timetable, and invented members to test with. Nobody in there is real |
 | `tools`     | The script that builds the invented members' files, and the guard on every commit    |

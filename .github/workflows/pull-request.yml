@@ -94,7 +94,8 @@ jobs:
         run: pnpm exec playwright test
 
   # Puts that same build online. All green does not wait for it, because it cannot run for everyone:
-  # updates from Dependabot and copies of this repository do not get the token.
+  # updates from Dependabot and copies of this repository do not get the token. clean-up.yml deletes
+  # the preview, and has the same condition and the same name for it.
   preview:
     name: Preview
     needs: build
@@ -128,23 +129,31 @@ jobs:
           CF_SEND_TELEMETRY: 'false'
           NAME: pr-${{ github.event.pull_request.number }}
         run: |
-          address=$(pnpm exec cf previews deploy ./dist --preview-name "$NAME" |
-            tee /dev/stderr | jq --exit-status --raw-output '.preview_urls[0] //
-              error("It has no address. Turn on Preview for this Worker at workers.dev.")')
-          echo "url=$address/p/innov8mma-wrapped/" >> "$GITHUB_OUTPUT"
+          answer=$(pnpm exec cf previews deploy ./dist --preview-name "$NAME")
+          echo "$answer"
+          link=$(jq --raw-output '.preview_urls[0] // empty' <<< "$answer")
+          if [[ -z "$link" ]]; then
+            echo "::error::The preview has no address. Open this Worker in Cloudflare's dashboard and turn on Preview under Worker URL."
+            exit 1
+          fi
+          upload=$(jq --raw-output '.deployment_urls[0]' <<< "$answer")
+          echo "link=$link/p/innov8mma-wrapped/" >> "$GITHUB_OUTPUT"
+          echo "upload=$upload/p/innov8mma-wrapped/" >> "$GITHUB_OUTPUT"
+      # For a few seconds the link still shows the version before. Every upload also has an address of
+      # its own, which never does. It is new, so it may need more than one try.
       - name: Open it in a browser
         env:
-          SITE_URL: ${{ steps.upload.outputs.url }}
-        run: pnpm exec playwright test open --project Android
+          SITE_URL: ${{ steps.upload.outputs.upload }}
+        run: pnpm exec playwright test open --project Android --retries 3
       - name: Put the link on the pull request
         env:
           GH_TOKEN: ${{ github.token }}
           NUMBER: ${{ github.event.pull_request.number }}
           COMMIT: ${{ github.event.pull_request.head.sha }}
-          SITE_URL: ${{ steps.upload.outputs.url }}
+          LINK: ${{ steps.upload.outputs.link }}
         run: |
           gh pr comment "$NUMBER" --edit-last --create-if-none \
-            --body "Preview of ${COMMIT::7}: $SITE_URL"
+            --body "Preview of ${COMMIT::7}: $LINK"
 
   # The main branch asks for this one. GitHub counts a skipped job as passed, so it always runs,
   # and only four times "success" is good enough.
