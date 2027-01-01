@@ -1,0 +1,46 @@
+name: Clean up
+
+# GitHub does not start this for a pull request that has a merge conflict. Its preview stays until
+# there are 100 of them, when Cloudflare deletes the oldest by itself.
+on:
+  pull_request:
+    types: [closed]
+
+permissions: {}
+
+# The same group as the checks in pull-request.yml. A preview that is still being made is stopped
+# first, so that it cannot appear after this.
+concurrency:
+  group: pull-request-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  preview:
+    name: Delete the preview
+    # The pull requests that get a preview.
+    if: >-
+      github.event.pull_request.user.login != 'dependabot[bot]' &&
+      github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - name: Get the code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the tools and packages
+        uses: $/.github/actions/setup
+      - name: Delete it
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
+          CF_SEND_TELEMETRY: 'false'
+          NAME: pr-${{ github.event.pull_request.number }}
+        run: |
+          if ! answer=$(pnpm exec cf previews delete "$NAME" --worker innov8mma-wrapped --force 2>&1); then
+            echo "$answer"
+            # There is none if the build never passed. Anything else is a real problem.
+            [[ "$answer" == *"Preview not found."* ]]
+          fi
