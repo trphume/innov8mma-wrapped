@@ -45,6 +45,12 @@ GitHub also puts the build of each pull request online and writes the link on th
 
 A commit formats and lints the files it changes, and is refused if `check:private` finds something.
 
+## Release it
+
+Merging a pull request is the whole release. GitHub runs the checks again and uploads the build without showing it to anyone. If it works, it goes to <https://phume.mtsrk.com/p/innov8mma-wrapped/> and is tested there once more. If that last test fails, the version before comes back by itself, and GitHub sends an email to whoever merged.
+
+A release has no number. Its name is its commit, which is in the page as `<meta name="release">` and at Cloudflare as the tag of the version. An older version can also be brought back by hand, under Deployments of the Worker `innov8mma-wrapped`.
+
 ## What is in here
 
 | Folder      | Holds                                                                                |
@@ -57,6 +63,6 @@ A commit formats and lints the files it changes, and is refused if `check:privat
 | `data`      | The gym's 2026 timetable, and invented members to test with. Nobody in there is real |
 | `tools`     | The script that builds the invented members' files, and the guard on every commit    |
 | `docs`      | Notes on where the timetable came from                                               |
-| `.github`   | The checks and the preview of every pull request, and the weekly package updates     |
+| `.github`   | The checks, previews and releases, and the weekly package updates                    |
 
 The words this project uses are explained in [CONTEXT.md](CONTEXT.md).

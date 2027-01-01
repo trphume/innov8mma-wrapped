@@ -4,7 +4,7 @@ name: Check and release
 on:
   pull_request:
   push:
-    branches: [main, 10-automatic-release]
+    branches: [main]
 
 # Nothing is allowed unless a job asks for it.
 permissions: {}
@@ -210,17 +210,68 @@ jobs:
         with:
           name: site
           path: dist
-      - name: Look at the answers, for now
+      # What Cloudflare answers to some of these commands holds the owner's email address, and everyone
+      # can read this log. So the answers are never printed. Errors still are.
+      - name: Look at what is online now
+        id: before
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          answer=$(pnpm exec cf workers deployments list --worker innov8mma-wrapped)
+          version=$(jq --exit-status --raw-output '.deployments[0].versions[0].version_id' <<< "$answer")
+          answer=$(pnpm exec cf workers versions get "$version" --worker innov8mma-wrapped)
+          commit=$(jq --raw-output '.annotations["workers/tag"] // empty' <<< "$answer")
+          echo "Version $version, commit ${commit:-unknown}"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          # Releases wait for each other, but someone can still run an old one again.
+          if [[ -n "$commit" ]]; then
+            order=$(gh api "repos/$GITHUB_REPOSITORY/compare/$commit...$RELEASE" --jq .status)
+            if [[ "$order" == behind ]]; then
+              echo "::error::A newer commit is already online, so this one stays offline."
+              exit 1
+            fi
+          fi
+      - name: Upload the new version, without visitors
+        id: upload
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           WRANGLER_OUTPUT_FILE_PATH: ${{ runner.temp }}/upload.json
         run: |
-          names='[paths(scalars) | map(tostring) | join(".")] | unique'
-          pnpm exec cf workers deployments list --worker innov8mma-wrapped > "$RUNNER_TEMP/deployments.json"
-          jq --compact-output "$names" "$RUNNER_TEMP/deployments.json" | head -c 3000
           pnpm exec cf workers versions create ./dist --tag "$RELEASE"
-          jq --compact-output . "$WRANGLER_OUTPUT_FILE_PATH"
-          id=$(jq --raw-output 'select(.type == "version-upload").version_id' "$WRANGLER_OUTPUT_FILE_PATH")
-          pnpm exec cf workers versions get "$id" --worker innov8mma-wrapped > "$RUNNER_TEMP/version.json"
-          jq --compact-output "$names" "$RUNNER_TEMP/version.json"
-          jq '.. | .["workers/tag"]? // empty' "$RUNNER_TEMP/version.json"
+          jq --raw-output 'select(.type == "version-upload")
+            | "version=\(.version_id)", "address=\(.preview_url)/p/innov8mma-wrapped/"' \
+            "$WRANGLER_OUTPUT_FILE_PATH" >> "$GITHUB_OUTPUT"
+      # Its address is new, so it may need more than one try.
+      - name: Test it
+        env:
+          SITE_URL: ${{ steps.upload.outputs.address }}
+        run: pnpm exec playwright test open --project Android --retries 3
+      # `cf deploy` would also change settings of the Worker. This only changes what visitors get.
+      - name: Send everyone to it
+        id: switch
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERSION: ${{ steps.upload.outputs.version }}
+        run: |
+          pnpm exec cf workers deployments create --worker innov8mma-wrapped --strategy percentage \
+            --versions "[{\"version_id\":\"$VERSION\",\"percentage\":100}]" > /dev/null
+      - name: Test the live address
+        env:
+          SITE_URL: https://phume.mtsrk.com/p/innov8mma-wrapped/
+        run: |
+          # For a few seconds it still shows the version before. If that never ends, the test says so.
+          for _ in {1..30}; do
+            [[ "$(curl --silent --max-time 5 "$SITE_URL")" == *"$RELEASE"* ]] && break
+            sleep 2
+          done
+          pnpm exec playwright test open --project Android --retries 3
+      - name: Bring the version before back
+        if: ${{ !success() && steps.switch.outcome != 'skipped' }}
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          VERSION: ${{ steps.before.outputs.version }}
+        run: |
+          pnpm exec cf workers deployments create --worker innov8mma-wrapped --strategy percentage \
+            --versions "[{\"version_id\":\"$VERSION\",\"percentage\":100}]" > /dev/null
+          echo "::error::This release did not work on the live address. Version $VERSION is back."
