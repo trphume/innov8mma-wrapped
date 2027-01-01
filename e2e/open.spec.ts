@@ -1,5 +1,8 @@
 import { expect, type Response, test } from '@playwright/test';
 
+// These tests are also the smoke test: a quick look at whether a new version works at all. They run
+// on every preview, and after a release on the live address, where a failure takes the release back.
+
 test('the page opens and the app starts', async ({ page }) => {
   const response = await page.goto('');
 
@@ -38,6 +41,8 @@ test('everything is sent with the headers in public/_headers', async ({ page }) 
   await page.goto('');
   await expect(page.getByText('Coming soon.')).toBeVisible();
 
+  // Every answer counts, also one from somewhere else. On the live address Cloudflare can add a script
+  // of its own, Web Analytics, which has none of these headers. It has to stay off.
   for (const response of responses) {
     expect.soft(response.headers(), response.url()).toMatchObject({
       // Cloudflare adds this one to every preview by itself, so there it proves nothing.
