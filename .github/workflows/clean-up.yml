@@ -38,4 +38,9 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ vars.CLOUDFLARE_ACCOUNT_ID }}
           CF_SEND_TELEMETRY: 'false'
           NAME: pr-${{ github.event.pull_request.number }}
-        run: pnpm exec cf previews delete "$NAME" --worker innov8mma-wrapped --force
+        run: |
+          if ! answer=$(pnpm exec cf previews delete "$NAME" --worker innov8mma-wrapped --force 2>&1); then
+            echo "$answer"
+            # There is none if the build never passed. Anything else is a real problem.
+            [[ "$answer" == *"Preview not found."* ]]
+          fi
