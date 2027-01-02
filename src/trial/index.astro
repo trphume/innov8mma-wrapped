@@ -1,0 +1,51 @@
+---
+import { fontData } from 'astro:assets';
+import type { Font } from './makePicture';
+import { TrialPage } from './TrialPage';
+
+const fonts = (['--font-kanit', '--font-noto-sans-thai'] as const).map((variable): Font => ({
+  variable,
+  files: fontData[variable].map(({ src: [file], weight = '400', style = 'normal' }) => {
+    if (!file) throw new Error(`${variable} has no file`);
+    return { url: file.url, weight, style };
+  }),
+}));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Phone trial</title>
+    <style is:global>
+      button,
+      input {
+        min-height: 44px;
+        font: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Phone trial</h1>
+    <p>Finds out what this phone can do. Not in the live site.</p>
+    <TrialPage client:only="react" fonts={fonts}>
+      <p slot="fallback" id="not-started">
+        If this does not go away, the app did not start in this browser:
+      </p>
+    </TrialPage>
+    <script is:inline>
+      // Plain old code, because it has to work where the app does not start. Astro only tells the
+      // console why that is, and a phone has none to look at.
+      (function () {
+        var note = document.getElementById('not-started');
+        var log = console.error;
+        note.append(' ' + navigator.userAgent);
+        console.error = function () {
+          note.append(' ' + Array.prototype.join.call(arguments, ' '));
+          log.apply(console, arguments);
+        };
+      })();
+    </script>
+  </body>
+</html>

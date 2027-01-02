@@ -3,6 +3,7 @@
  * saved picture cannot see those.
  */
 export const COLOURS = {
+  ink: '#0D0D0D',
   peach: '#F7D2BE',
   /** The Fighter before the member has given it anything. Each shade belongs to the colour above it. */
   unfinishedFighter: {

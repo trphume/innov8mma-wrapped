@@ -1,19 +1,10 @@
-import {
-  copyFileSync,
-  existsSync,
-  readdirSync,
-  readFileSync,
-  rmSync,
-  writeFileSync,
-} from 'node:fs';
+import { copyFileSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { expect, test } from '@playwright/test';
-import { comparePictures } from './compare-pictures';
+import { APPROVED, expectApproved, SAVED_PICTURES } from './approved';
 
-// Every drawing once, compared with the picture of it that the owner approved, in e2e/approved. Only
-// `pnpm approve:drawings` makes new ones. This runs with playwright.drawings.config.ts, in a container.
-
-const APPROVED = 'e2e/approved';
+// Every drawing once, compared with the picture of it that the owner approved. This runs with
+// playwright.drawings.config.ts, in a container.
 
 /** A drawing, and the invented member it is drawn for. */
 const DRAWINGS = [
@@ -22,33 +13,17 @@ const DRAWINGS = [
 ];
 
 for (const { drawing, member } of DRAWINGS) {
-  test(`${drawing} looks as approved`, async ({ page }, testInfo) => {
+  test(`${drawing} looks as approved`, async ({ page }) => {
     await page.goto(`gallery/${drawing}/${member}/`);
-    const picture = await page.locator('svg').screenshot({ scale: 'device' });
 
-    const approvedFile = path.join(APPROVED, `${drawing}.png`);
-    if (testInfo.config.updateSnapshots !== 'none') {
-      writeFileSync(approvedFile, picture);
-      return;
-    }
-
-    // What is left in the output folder is what has to be looked at. GitHub shows it on the pull request.
-    const changedFile = testInfo.outputPath(`${drawing}.png`);
-    if (!existsSync(approvedFile)) {
-      writeFileSync(changedFile, picture);
-      throw new Error(`${drawing} has no approved picture yet`);
-    }
-    const approved = readFileSync(approvedFile);
-    if (approved.equals(picture)) return;
-    const comparison = await comparePictures(page, approved, picture);
-    if (comparison.different > 0) writeFileSync(changedFile, comparison.picture);
-    expect(comparison.different, `Pixels that changed. Look at ${changedFile}`).toBe(0);
+    await expectApproved(page, drawing, await page.locator('svg').screenshot({ scale: 'device' }));
   });
 }
 
-test('every approved picture belongs to a drawing', () => {
+test('every approved picture belongs to a drawing or a saved picture', () => {
   const testInfo = test.info();
-  const names = new Set(DRAWINGS.map(({ drawing }) => `${drawing}.png`));
+  const pictures = [...DRAWINGS.map(({ drawing }) => drawing), ...SAVED_PICTURES];
+  const names = new Set(pictures.map((name) => `${name}.png`));
   const left = readdirSync(APPROVED).filter((file) => !names.has(file));
   if (testInfo.config.updateSnapshots !== 'none') {
     for (const file of left) rmSync(path.join(APPROVED, file));
