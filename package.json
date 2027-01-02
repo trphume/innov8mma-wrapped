@@ -20,7 +20,8 @@
     "check:workflows": "zizmor --offline .github",
     "check:rules": "vitest run src --coverage",
     "check:commit": "vitest run tools",
-    "check:browser": "astro build && size-limit && playwright test"
+    "check:browser": "export GALLERY=true && astro build && size-limit && playwright test && playwright test --config playwright.drawings.config.ts",
+    "approve:drawings": "GALLERY=true astro build && playwright test --config playwright.drawings.config.ts --update-snapshots"
   },
   "dependencies": {
     "@astrojs/react": "7.1.11",

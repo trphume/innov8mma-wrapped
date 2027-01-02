@@ -33,6 +33,12 @@ test('a link without the last slash opens the app too', async ({ page, baseURL }
   await expect(page.getByText('Coming soon.')).toBeVisible();
 });
 
+test('the gallery of drawings is in previews only', async ({ request }) => {
+  const response = await request.get('gallery/');
+
+  expect(response.status()).toBe(process.env['GALLERY'] === 'true' ? 200 : 404);
+});
+
 test('everything is sent with the headers in public/_headers', async ({ page }) => {
   test.skip(!process.env['SITE_URL'], 'Cloudflare sends the headers, so the site has to be online');
   const responses: Response[] = [];
