@@ -123,9 +123,8 @@ jobs:
         if: ${{ !cancelled() && steps.site.outcome == 'success' && github.event_name == 'pull_request' }}
         continue-on-error: true
         run: |
-          rm -f e2e/approved/*
-          # Without any pictures on the main branch, every drawing is new.
-          git restore --source HEAD^1 -- e2e/approved || true
+          # This also takes away the pictures that the main branch does not have.
+          git restore --source HEAD^1 -- e2e/approved
           pnpm exec playwright test --config playwright.drawings.config.ts --output changed-drawings
       - name: Hand the changed drawings to the preview
         id: changed-drawings
