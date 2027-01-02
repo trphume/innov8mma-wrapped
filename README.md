@@ -8,7 +8,7 @@ It is still being built. For now there is only an empty page.
 
 ## Start it
 
-You need a Mac or Linux, and [mise](https://mise.jdx.dev/getting-started.html), which installs everything else. Install it, turn it on in your shell as its guide says, and open a new terminal.
+You need a Mac or Linux, and [mise](https://mise.jdx.dev/getting-started.html), which installs everything else except Docker. Only the checks need that. Install it, turn it on in your shell as its guide says, and open a new terminal.
 
 Then, in this folder:
 
@@ -29,7 +29,7 @@ Every drawing is at `http://localhost:4321/p/innov8mma-wrapped/gallery/`, for ea
 pnpm check       # runs every check, and fails if one of them fails
 ```
 
-The check of the drawings needs [Docker](https://docs.docker.com/get-started/get-docker/), and it has to be running. The first time, it downloads a container of about 1 GB.
+The check of the drawings needs [Docker](https://docs.docker.com/get-started/get-docker/), and it has to be running. The first time, it downloads a container of about 1 GB. That one is for ARM processors, as in a Mac. On any other, Docker can only run it with QEMU.
 
 | One check alone        | Looks at                                                                                   |
 | ---------------------- | ------------------------------------------------------------------------------------------ |
@@ -57,7 +57,7 @@ Every drawing has an approved picture in `e2e/approved`, and the check fails if 
 pnpm approve:drawings   # makes new approved pictures
 ```
 
-Nothing else makes them. Commit them together with the change. GitHub then shows every drawing that is not the same as on the main branch on the pull request, and merging it approves them.
+Nothing else makes them. Commit them together with the change. The comment with the link to the preview shows every drawing that is new, gone or not the same as on the main branch. Merging it approves them. An update from Dependabot has no preview, so there they are in the files of the run.
 
 Each computer draws a little differently. So the pictures are always drawn by the browser in Playwright's container for ARM processors, on a Mac and on GitHub. A new version of Playwright brings a new browser, which can change every picture a little.
 

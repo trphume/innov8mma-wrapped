@@ -13,7 +13,6 @@ export default defineConfig({
   ...config,
   testIgnore: [],
   testMatch: 'drawings.spec.ts',
-  snapshotPathTemplate: 'e2e/approved/{arg}{ext}',
   // Only `--update-snapshots` makes approved pictures, also when one is missing.
   updateSnapshots: 'none',
   projects: [{ name: 'Drawings', use: { ...devices['Desktop Chrome'], deviceScaleFactor: 2 } }],

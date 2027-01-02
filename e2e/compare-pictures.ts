@@ -4,9 +4,11 @@ import type { Page } from '@playwright/test';
  * Compares two pictures pixel by pixel, in the browser. Playwright's own comparison leaves out every
  * pixel that looks like the smooth edge of a line, and would miss a nose that moved a little.
  *
+ * It leaves the page empty.
+ *
  * @returns how many pixels differ, and one picture with the old one, the new one and the difference
  */
-export async function sideBySide(page: Page, before: Buffer, after: Buffer) {
+export async function comparePictures(page: Page, before: Buffer, after: Buffer) {
   await page.goto('about:blank');
   const { different, picture } = await page.evaluate(
     async (files) => {
@@ -36,6 +38,9 @@ export async function sideBySide(page: Page, before: Buffer, after: Buffer) {
       context.globalAlpha = 0.25;
       context.drawImage(now, width * 2, 0);
       context.globalAlpha = 1;
+      context.beginPath();
+      context.rect(width * 2, 0, width, height);
+      context.clip();
       context.fillStyle = 'red';
       let count = 0;
       for (const [i, pixel] of oldPixels.entries()) {

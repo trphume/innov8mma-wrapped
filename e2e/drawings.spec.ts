@@ -1,10 +1,19 @@
-import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import {
+  copyFileSync,
+  existsSync,
+  readdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from 'node:fs';
 import path from 'node:path';
 import { expect, test } from '@playwright/test';
-import { sideBySide } from './side-by-side';
+import { comparePictures } from './compare-pictures';
 
 // Every drawing once, compared with the picture of it that the owner approved, in e2e/approved. Only
 // `pnpm approve:drawings` makes new ones. This runs with playwright.drawings.config.ts, in a container.
+
+const APPROVED = 'e2e/approved';
 
 /** A drawing, and the invented member it is drawn for. */
 const DRAWINGS = [
@@ -17,9 +26,8 @@ for (const { drawing, member } of DRAWINGS) {
     await page.goto(`gallery/${drawing}/${member}/`);
     const picture = await page.locator('svg').screenshot({ scale: 'device' });
 
-    const approvedFile = testInfo.snapshotPath(`${drawing}.png`);
+    const approvedFile = path.join(APPROVED, `${drawing}.png`);
     if (testInfo.config.updateSnapshots !== 'none') {
-      mkdirSync(path.dirname(approvedFile), { recursive: true });
       writeFileSync(approvedFile, picture);
       return;
     }
@@ -32,13 +40,29 @@ for (const { drawing, member } of DRAWINGS) {
     }
     const approved = readFileSync(approvedFile);
     if (approved.equals(picture)) return;
-    const comparison = await sideBySide(page, approved, picture);
+    const comparison = await comparePictures(page, approved, picture);
     if (comparison.different > 0) writeFileSync(changedFile, comparison.picture);
     expect(comparison.different, `Pixels that changed. Look at ${changedFile}`).toBe(0);
   });
 }
 
-test('the gallery has these drawings, each for every invented member', async ({ page }) => {
+test('every approved picture belongs to a drawing', () => {
+  const testInfo = test.info();
+  const names = new Set(DRAWINGS.map(({ drawing }) => `${drawing}.png`));
+  const left = readdirSync(APPROVED).filter((file) => !names.has(file));
+  if (testInfo.config.updateSnapshots !== 'none') {
+    for (const file of left) rmSync(path.join(APPROVED, file));
+    return;
+  }
+  for (const file of left) copyFileSync(path.join(APPROVED, file), testInfo.outputPath(file));
+
+  expect(left).toEqual([]);
+});
+
+test('the gallery has these drawings, each for every invented member', async ({
+  page,
+  baseURL,
+}) => {
   const members = readdirSync('data/personas', { withFileTypes: true })
     .filter((entry) => entry.isDirectory())
     .map((folder) => folder.name);
@@ -47,9 +71,9 @@ test('the gallery has these drawings, each for every invented member', async ({ 
 
   const links = await page
     .getByRole('link')
-    .evaluateAll((all) => all.map((link) => link.getAttribute('href')));
+    .evaluateAll((all) => all.map((link) => link.getAttribute('href') ?? ''));
   const expected = DRAWINGS.flatMap(({ drawing }) =>
-    members.map((member) => `/p/innov8mma-wrapped/gallery/${drawing}/${member}/`),
+    members.map((member) => `${baseURL}gallery/${drawing}/${member}/`),
   );
-  expect(new Set(links)).toEqual(new Set(expected));
+  expect(new Set(links.map((link) => new URL(link, baseURL).href))).toEqual(new Set(expected));
 });

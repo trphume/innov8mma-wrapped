@@ -3,7 +3,7 @@ import type { Outcome } from '../rules/rules';
 
 /** What the member picked. Nothing is filled in until they pick it. */
 export type Choices = {
-  wearsGi?: boolean;
+  kit?: 'gi' | 'no-gi';
   belt?: { colour: 'white' | 'blue' | 'purple' | 'brown' | 'black'; stripes: number };
 };
 
