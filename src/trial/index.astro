@@ -1,0 +1,47 @@
+---
+import { fontData } from 'astro:assets';
+import type { Font } from './makePicture';
+import { TrialPage } from './TrialPage';
+
+const fonts = (['--font-kanit', '--font-noto-sans-thai'] as const).map((variable): Font => ({
+  variable,
+  files: fontData[variable].map(({ src: [file], weight = '400', style = 'normal' }) => {
+    if (!file) throw new Error(`${variable} has no file`);
+    return { url: file.url, weight, style };
+  }),
+}));
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Phone trial</title>
+    <style is:global>
+      button,
+      input {
+        min-height: 44px;
+        font: inherit;
+      }
+
+      /* One line for each, so that a single screenshot shows them all and what happened too. */
+      dt,
+      dd {
+        display: inline;
+        margin: 0;
+      }
+
+      dt::after {
+        content: ': ';
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Phone trial</h1>
+    <p>Finds out what this phone can do. Not in the live site.</p>
+    <TrialPage client:only="react" fonts={fonts}>
+      <p slot="fallback">If this does not go away, the scripts did not start in this browser.</p>
+    </TrialPage>
+  </body>
+</html>

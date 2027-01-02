@@ -23,6 +23,8 @@ You only need the setup command again when the versions change.
 
 Every drawing is at `http://localhost:4321/p/innov8mma-wrapped/gallery/`, for each invented member and at a fixed moment.
 
+The page at `http://localhost:4321/p/innov8mma-wrapped/trial/` is for trying things out on real phones, before they are built for good. It reads a member's file, draws one picture from it, shares and saves that picture, and shows what the browser can do.
+
 ## Check it
 
 ```sh
@@ -45,13 +47,13 @@ The check of the drawings needs [Docker](https://docs.docker.com/get-started/get
 
 GitHub runs the same checks on every pull request, and looks at its title. If one is red, it cannot be merged. The size limits are in `.size-limit.ts`.
 
-GitHub also puts the build of each pull request online and writes the link on the pull request, so that it can be tried on a phone. That build has the gallery too. This works for branches of this repository, not for copies of it or for Dependabot. This check is called Preview, and a red one does not stop a merge. Closing the pull request takes the preview down.
+GitHub also puts the build of each pull request online and writes the link on the pull request, so that it can be tried on a phone. That build has the gallery and the trial page too. This works for branches of this repository, not for copies of it or for Dependabot. This check is called Preview, and a red one does not stop a merge. Closing the pull request takes the preview down.
 
 A commit formats and lints the files it changes, and is refused if `check:private` finds something.
 
 ## Change a drawing
 
-Every drawing has an approved picture in `e2e/approved`, and the check fails if one pixel is different. To look at a change, open the picture that the failed check names: it has the approved drawing, the new one and the difference in red. If the change is meant:
+Every drawing has an approved picture in `e2e/approved`. So does the picture that the trial page saves, once for Chromium and once for WebKit, the engine of Safari. The check fails if one pixel is different. To look at a change, open the picture that the failed check names: it has the approved drawing, the new one and the difference in red. If the change is meant:
 
 ```sh
 pnpm approve:drawings   # makes new approved pictures
@@ -71,7 +73,7 @@ Both times it is the same smoke test, `e2e/open.spec.ts`, in a simulated Android
 
 - the page opens and the app starts
 - the page is from the commit that was just released
-- the gallery is not there
+- the gallery and the trial page are not there
 - links still work with text added by another app, such as `?fbclid=abc`, and without the last slash
 - the page and everything it loads are sent with the headers in `public/_headers`, which also hide the app from search engines
 
@@ -91,6 +93,7 @@ A release has no number. Its name is its commit. The build writes it into the pa
 | -------------- | ------------------------------------------------------------------------------------ |
 | `src/drawings` | The drawings, and the one list of their colours                                      |
 | `src/gallery`  | The pages that show every drawing. They are not in the live site                     |
+| `src/trial`    | The page for trying things out on real phones. It is not in the live site            |
 | `src/pages`    | The plain pages, built with Astro                                                    |
 | `src/app`      | The React app, which runs only in the browser                                        |
 | `src/rules`    | The rules that turn a member's file into their result                                |

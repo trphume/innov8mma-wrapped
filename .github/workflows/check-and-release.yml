@@ -20,8 +20,8 @@ env:
   RELEASE: ${{ github.event.pull_request.head.sha || github.sha }}
   # The same as `base` in astro.config.ts, with a slash at the end.
   BASE: /p/innov8mma-wrapped/
-  # Whether the site has the gallery of drawings. The one that goes live does not. The build reads this,
-  # and the browser tests check it.
+  # Whether the site has the gallery of drawings and the trial page. The one that goes live does not. The
+  # build reads this, and the browser tests check it.
   GALLERY: ${{ github.event_name == 'pull_request' }}
 
 jobs:
@@ -204,7 +204,8 @@ jobs:
           LINK: ${{ steps.upload.outputs.link }}
           UPLOAD: ${{ steps.upload.outputs.upload }}
         run: |
-          echo "Preview of ${RELEASE::7}: $LINK and [every drawing](${LINK}gallery/)" > comment.md
+          echo "Preview of ${RELEASE::7}: $LINK, [every drawing](${LINK}gallery/)" \
+            "and [the phone trial](${LINK}trial/)" > comment.md
           if [[ -d dist/changed-drawings ]]; then
             printf '\nThese drawings changed: on the main branch, now, and the difference in red. %s\n' \
               "One that is new or gone stands alone." >> comment.md
