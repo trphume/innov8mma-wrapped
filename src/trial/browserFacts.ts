@@ -15,19 +15,17 @@ function canSharePicture(): boolean {
 }
 
 /** What the browser can and cannot do, so that a screenshot is enough to report a problem. */
-export function browserFacts(): { name: string; value: string }[] {
+export function browserFacts(): string[] {
   const app = APPS.find(({ mark }) => mark.test(navigator.userAgent));
   return [
-    { name: 'Opened in', value: app?.name ?? 'A browser, or an app that does not say so' },
-    { name: 'Can share', value: yesOrNo('share' in navigator) },
-    { name: 'Can share a picture', value: yesOrNo(canSharePicture()) },
-    { name: 'Can download', value: yesOrNo('download' in HTMLAnchorElement.prototype) },
-    { name: 'Can copy', value: yesOrNo('clipboard' in navigator) },
-    {
-      name: 'Screen',
-      value: `${window.innerWidth} by ${window.innerHeight}, enlarged ${window.devicePixelRatio} times`,
-    },
-    { name: 'Browser', value: navigator.userAgent },
-    { name: 'Commit', value: RELEASE },
+    `Opened in: ${app?.name ?? 'A browser, or an app that does not say so'}`,
+    `Can share: ${yesOrNo('share' in navigator)}`,
+    `Can share a picture: ${yesOrNo(canSharePicture())}`,
+    // The browser of an app can know these links and still do nothing with them.
+    `Knows download links, which may still not work: ${yesOrNo('download' in HTMLAnchorElement.prototype)}`,
+    `Can copy: ${yesOrNo('clipboard' in navigator)}`,
+    `Screen: ${window.innerWidth} by ${window.innerHeight}, enlarged ${window.devicePixelRatio} times`,
+    `Browser: ${navigator.userAgent}`,
+    `Commit: ${RELEASE}`,
   ];
 }

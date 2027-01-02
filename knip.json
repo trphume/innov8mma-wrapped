@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/knip/schema.json",
   "entry": ["tools/*.{ts,mjs}", "data/personas/*/plan.mjs", "src/{gallery,trial}/*.astro"],
-  "ignoreDependencies": ["@fontsource/.+"],
+  "ignoreDependencies": ["@fontsource/kanit", "@fontsource/noto-sans-thai"],
   "ignoreBinaries": ["betterleaks", "zizmor"]
 }

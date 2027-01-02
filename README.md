@@ -43,7 +43,7 @@ The check of the drawings needs [Docker](https://docs.docker.com/get-started/get
 | `pnpm check:workflows` | Unsafe settings in the GitHub workflows                                                    |
 | `pnpm check:rules`     | The rules, from a member's file to their result, and whether 95% of their lines are tested |
 | `pnpm check:commit`    | What happens at a commit, by making real ones in a copy of the project                     |
-| `pnpm check:browser`   | The built page: its size, a simulated iPhone, Android phone and desktop, and every drawing |
+| `pnpm check:browser`   | The built page: size, simulated iPhone, Android and desktop, drawings and saved picture    |
 
 GitHub runs the same checks on every pull request, and looks at its title. If one is red, it cannot be merged. The size limits are in `.size-limit.ts`.
 
@@ -61,7 +61,7 @@ pnpm approve:drawings   # makes new approved pictures
 
 Nothing else makes them. Commit them together with the change. The comment with the link to the preview shows every drawing that is new, gone or not the same as on the main branch. Merging it approves them. An update from Dependabot has no preview, so there they are in the files of the run.
 
-Each computer draws a little differently. So the pictures are always drawn by the browser in Playwright's container for ARM processors, on a Mac and on GitHub. On GitHub, E2E uses that container for all its tests. To do the same here: `CONTAINER=true pnpm exec playwright test`. A new version of Playwright brings a new browser, which can change every picture a little.
+Each computer draws a little differently. So the pictures are always drawn by the browsers in Playwright's container for ARM processors, on a Mac and on GitHub. On GitHub, E2E uses that container for all its tests. To do the same here: `CONTAINER=true pnpm exec playwright test`. A new version of Playwright brings a new browser, which can change every picture a little.
 
 A new drawing gets a line in `src/gallery/drawings.ts` and one in `e2e/drawings.spec.ts`.
 

@@ -2,9 +2,6 @@ import type { ReactElement } from 'react';
 import { flushSync } from 'react-dom';
 import { createRoot } from 'react-dom/client';
 
-const WIDTH = 1080;
-const HEIGHT = 1920;
-
 export type Font = {
   /** The CSS variable that drawings name the font by, such as `--font-kanit`. */
   variable: string;
@@ -51,26 +48,43 @@ async function embed({ variable, files }: Font): Promise<string> {
 }
 
 /**
- * Turns a drawing into a PNG of 1080 by 1920, the size of a story. Takes a moment, so it has to be
- * done before the member taps: phones only share for a few seconds after a tap.
+ * Turns a drawing into a PNG of the same size. Takes a moment, so it has to be done before the member
+ * taps: phones only share for a few seconds after a tap.
+ *
+ * @param say hears about every step before it starts
  */
-export async function makePicture(drawing: ReactElement, fonts: readonly Font[]): Promise<File> {
+export async function makePicture(
+  drawing: ReactElement,
+  fonts: readonly Font[],
+  say: (message: string) => void,
+): Promise<File> {
   const svg = draw(drawing);
   const style = document.createElementNS(svg.namespaceURI, 'style');
+  say('Loading the fonts');
   style.textContent = (await Promise.all(fonts.map(embed))).join('');
   svg.prepend(style);
 
+  say('Drawing');
   const image = new Image();
   const text = new XMLSerializer().serializeToString(svg);
   image.src = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(text)}`;
   await image.decode();
-
   const canvas = document.createElement('canvas');
-  canvas.width = WIDTH;
-  canvas.height = HEIGHT;
+  canvas.width = image.naturalWidth;
+  canvas.height = image.naturalHeight;
   const context = canvas.getContext('2d');
   if (!context) throw new Error('The browser cannot draw');
-  context.drawImage(image, 0, 0, WIDTH, HEIGHT);
+  context.drawImage(image, 0, 0);
+
+  // Safari can say that the image is ready before the fonts in it are, and only the first time:
+  // https://bugs.webkit.org/show_bug.cgi?id=219770. So everything is drawn twice.
+  const first = canvas.toDataURL();
+  await new Promise((resolve) => setTimeout(resolve, 500));
+  context.clearRect(0, 0, canvas.width, canvas.height);
+  context.drawImage(image, 0, 0);
+  say(`The fonts were ${canvas.toDataURL() === first ? 'there at once' : 'late'}`);
+
+  say('Making the PNG');
   const png = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, 'image/png'));
   if (!png) throw new Error('The browser made no PNG');
   return new File([png], 'innov8-wrapped.png', { type: 'image/png' });

@@ -33,9 +33,9 @@ test('a link without the last slash opens the app too', async ({ page, baseURL }
   await expect(page.getByText('Coming soon.')).toBeVisible();
 });
 
-for (const page of ['gallery/', 'trial/']) {
-  test(`${page} is in previews only`, async ({ request }) => {
-    const response = await request.get(page);
+for (const path of ['gallery/', 'trial/']) {
+  test(`${path} is in previews only`, async ({ request }) => {
+    const response = await request.get(path);
 
     expect(response.status()).toBe(process.env['GALLERY'] === 'true' ? 200 : 404);
   });

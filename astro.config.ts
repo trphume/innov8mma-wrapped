@@ -33,6 +33,7 @@ const previewPages: AstroIntegration = {
   name: 'preview-pages',
   hooks: {
     'astro:config:setup': ({ command, injectRoute, updateConfig }) => {
+      // Only a build goes live. Everything else may have them, and the type check needs the fonts.
       if (command === 'build' && process.env['GALLERY'] !== 'true') return;
       injectRoute({ pattern: '/gallery', entrypoint: './src/gallery/index.astro' });
       injectRoute({

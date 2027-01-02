@@ -6,7 +6,7 @@ import type { SizeLimitConfig } from 'size-limit';
  * Fonts may take 60 kB per language. They get their line here together with the first font in the live
  * site, because a path without files is an error.
  *
- * A build with GALLERY=true also counts the scripts and the fonts of the trial page.
+ * A build with GALLERY=true also counts the scripts, fonts and example file of the trial page.
  */
 export default [
   {

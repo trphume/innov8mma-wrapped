@@ -14,7 +14,7 @@ const NOTO_SANS_THAI = {
 };
 
 /** All that can go wrong in a saved picture: the Fighter, a number, and both fonts in two scripts. */
-export function TrialPicture({ rows }: { rows: number }) {
+export function TrialPicture({ rowCount }: { rowCount: number }) {
   return (
     <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">
       <rect width="1080" height="1920" fill={COLOURS.peach} />
@@ -25,7 +25,7 @@ export function TrialPicture({ rows }: { rows: number }) {
         ทั้งหมดในไฟล์นี้
       </text>
       <text {...KANIT} x="70" y="480" fontSize="320">
-        {rows}
+        {rowCount}
       </text>
       <text {...KANIT} x="80" y="590" fontSize="88">
         rows in this file
