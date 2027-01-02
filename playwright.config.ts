@@ -12,6 +12,8 @@ const onlineUrl = process.env['SITE_URL'];
  */
 export default defineConfig({
   testDir: 'e2e',
+  // These need a container. See playwright.drawings.config.ts.
+  testIgnore: 'drawings.spec.ts',
   fullyParallel: true,
   // A forgotten `test.only` would skip all other tests without a word.
   forbidOnly: Boolean(process.env['CI']),

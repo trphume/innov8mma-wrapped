@@ -9,6 +9,7 @@ An unofficial year in review for members of a gym. A member's CSV goes in and se
 - `mise run setup` once in every new checkout, then `pnpm check` before every commit.
 - One rules test: `pnpm exec vitest run src -t "wrong file"`.
 - One browser test: `pnpm build`, then `pnpm exec playwright test -g "the page opens"`. It tests what is in `dist/`, so build again after a change.
+- One drawing: `GALLERY=true pnpm build`, then `pnpm exec playwright test --config playwright.drawings.config.ts -g "unfinished-fighter looks"`. It needs Docker.
 - `pnpm dev` goes to the background when an agent starts it, and prints an address that is a 404. The page is at `http://localhost:4321/p/innov8mma-wrapped/`. Stop it with `pnpm exec astro dev stop`.
 
 ## Tests
@@ -18,7 +19,7 @@ There are two places to test, and no others for the app:
 1. **The rules**, in `src/rules`. CSV text, the timetable and a date go in, and the result is checked.
 2. **The app in a browser**, in `e2e`. The built site is opened and used from outside.
 
-Drawings, state, words and tracking are covered through the second. A test that breaks when only the inside changed is wrong. Test with the invented members in `data/personas`, never with a real export.
+Drawings, state, words and tracking are covered through the second. Each drawing is compared with its approved picture in `e2e/approved`. Only run `pnpm approve:drawings` when a drawing was meant to change, and look at the new pictures before you commit them. The owner approves them by merging. A test that breaks when only the inside changed is wrong. Test with the invented members in `data/personas`, never with a real export.
 
 ## Packages
 

@@ -1,0 +1,37 @@
+---
+import { DRAWINGS } from './drawings';
+import { MEMBERS } from './members';
+
+export function getStaticPaths() {
+  return DRAWINGS.flatMap(({ name, ...drawing }) =>
+    MEMBERS.map((member) => ({
+      params: { drawing: name, member: member.name },
+      props: { ...drawing, result: member.result },
+    })),
+  );
+}
+
+const { Drawing, ...scene } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{Astro.params.drawing} for {Astro.params.member}</title>
+    <style>
+      /* Nothing but the drawing, so that no other change on this page can move it. */
+      body {
+        margin: 0;
+      }
+
+      svg {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <Drawing {...scene} />
+  </body>
+</html>

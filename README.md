@@ -8,7 +8,7 @@ It is still being built. For now there is only an empty page.
 
 ## Start it
 
-You need a Mac or Linux, and [mise](https://mise.jdx.dev/getting-started.html), which installs everything else. Install it, turn it on in your shell as its guide says, and open a new terminal.
+You need a Mac or Linux, and [mise](https://mise.jdx.dev/getting-started.html), which installs everything else except Docker. Only the checks need that. Install it, turn it on in your shell as its guide says, and open a new terminal.
 
 Then, in this folder:
 
@@ -21,11 +21,15 @@ The page is at `http://localhost:4321/p/innov8mma-wrapped/`. There is nothing at
 
 You only need the setup command again when the versions change.
 
+Every drawing is at `http://localhost:4321/p/innov8mma-wrapped/gallery/`, for each invented member and at a fixed moment.
+
 ## Check it
 
 ```sh
 pnpm check       # runs every check, and fails if one of them fails
 ```
+
+The check of the drawings needs [Docker](https://docs.docker.com/get-started/get-docker/), and it has to be running. The first time, it downloads a container of about 1 GB. That one is for ARM processors, as in a Mac. On any other, Docker can only run it with QEMU.
 
 | One check alone        | Looks at                                                                                   |
 | ---------------------- | ------------------------------------------------------------------------------------------ |
@@ -37,13 +41,27 @@ pnpm check       # runs every check, and fails if one of them fails
 | `pnpm check:workflows` | Unsafe settings in the GitHub workflows                                                    |
 | `pnpm check:rules`     | The rules, from a member's file to their result, and whether 95% of their lines are tested |
 | `pnpm check:commit`    | What happens at a commit, by making real ones in a copy of the project                     |
-| `pnpm check:browser`   | The built page: its size, then a simulated iPhone, an Android phone and a desktop browser  |
+| `pnpm check:browser`   | The built page: its size, a simulated iPhone, Android phone and desktop, and every drawing |
 
 GitHub runs the same checks on every pull request, and looks at its title. If one is red, it cannot be merged. The size limits are in `.size-limit.ts`.
 
-GitHub also puts the build of each pull request online and writes the link on the pull request, so that it can be tried on a phone. This works for branches of this repository, not for copies of it or for Dependabot. This check is called Preview, and a red one does not stop a merge. Closing the pull request takes the preview down.
+GitHub also puts the build of each pull request online and writes the link on the pull request, so that it can be tried on a phone. That build has the gallery too. This works for branches of this repository, not for copies of it or for Dependabot. This check is called Preview, and a red one does not stop a merge. Closing the pull request takes the preview down.
 
 A commit formats and lints the files it changes, and is refused if `check:private` finds something.
+
+## Change a drawing
+
+Every drawing has an approved picture in `e2e/approved`, and the check fails if one pixel is different. To look at a change, open the picture that the failed check names: it has the approved drawing, the new one and the difference in red. If the change is meant:
+
+```sh
+pnpm approve:drawings   # makes new approved pictures
+```
+
+Nothing else makes them. Commit them together with the change. The comment with the link to the preview shows every drawing that is new, gone or not the same as on the main branch. Merging it approves them. An update from Dependabot has no preview, so there they are in the files of the run.
+
+Each computer draws a little differently. So the pictures are always drawn by the browser in Playwright's container for ARM processors, on a Mac and on GitHub. A new version of Playwright brings a new browser, which can change every picture a little.
+
+A new drawing gets a line in `src/gallery/drawings.ts` and one in `e2e/drawings.spec.ts`.
 
 ## Release it
 
@@ -53,6 +71,7 @@ Both times it is the same smoke test, `e2e/open.spec.ts`, in a simulated Android
 
 - the page opens and the app starts
 - the page is from the commit that was just released
+- the gallery is not there
 - links still work with text added by another app, such as `?fbclid=abc`, and without the last slash
 - the page and everything it loads are sent with the headers in `public/_headers`, which also hide the app from search engines
 
@@ -68,16 +87,18 @@ A release has no number. Its name is its commit. The build writes it into the pa
 
 ## What is in here
 
-| Folder      | Holds                                                                                |
-| ----------- | ------------------------------------------------------------------------------------ |
-| `src/pages` | The plain pages, built with Astro                                                    |
-| `src/app`   | The React app, which runs only in the browser                                        |
-| `src/rules` | The rules that turn a member's file into their result                                |
-| `public`    | The headers that Cloudflare sends with every page and file                           |
-| `e2e`       | The tests that open the built page in a browser                                      |
-| `data`      | The gym's 2026 timetable, and invented members to test with. Nobody in there is real |
-| `tools`     | The script that builds the invented members' files, and the guard on every commit    |
-| `docs`      | Notes on where the timetable came from                                               |
-| `.github`   | The checks, previews and releases, and the weekly package updates                    |
+| Folder         | Holds                                                                                |
+| -------------- | ------------------------------------------------------------------------------------ |
+| `src/drawings` | The drawings, and the one list of their colours                                      |
+| `src/gallery`  | The pages that show every drawing. They are not in the live site                     |
+| `src/pages`    | The plain pages, built with Astro                                                    |
+| `src/app`      | The React app, which runs only in the browser                                        |
+| `src/rules`    | The rules that turn a member's file into their result                                |
+| `public`       | The headers that Cloudflare sends with every page and file                           |
+| `e2e`          | The tests that open the built page in a browser, and the approved pictures           |
+| `data`         | The gym's 2026 timetable, and invented members to test with. Nobody in there is real |
+| `tools`        | The script that builds the invented members' files, and the guard on every commit    |
+| `docs`         | Notes on where the timetable came from                                               |
+| `.github`      | The checks, previews and releases, and the weekly package updates                    |
 
 The words this project uses are explained in [CONTEXT.md](CONTEXT.md).
